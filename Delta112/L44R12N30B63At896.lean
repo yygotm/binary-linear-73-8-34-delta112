@@ -1,0 +1,106 @@
+import Delta112.L44R12N30Group3
+
+namespace Binary73.Delta112.L44R12N30
+open L14 L22 L23 L27 L28 L35
+set_option maxRecDepth 8192
+set_option maxHeartbeats 5000000
+
+theorem part63at896 (j : Nat) (hl : 896 ≤ j) (hr : j < 896 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0xe2e2a62e2e2e6ae24c00804480ccc40000004444cccc0000e22e2ee22ee2e22ee2e22e2ea62e6ae2448080cc004cc400088044444cc40000e22e2ee22ee2e22ee2e2a62e2e2e6ae2cc808044004cc400808044444c4c0000e22e2ee22ee2e22ee2e22e2ea62e6ae2c40080cc80ccc40088004444cc440000e22e2ee22ee2e22e6ae2a62ea62e6ae24c00804480ccc4008800444444cc0000e22e2ee22ee2e22e6ae22e2e2e2e6ae2448080cc004cc40080804444c4c40000e22e2ee22ee2e22e6ae2a62ea62e6ae2cc808044004cc40008804444c44c0000e22e2ee22ee2e22e6ae22e2e2e2e6ae2c40080cc80ccc4000000444444440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at904 (j : Nat) (hl : 904 ≤ j) (hr : j < 904 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0xe2e2a62e2e2e6ae24480004c80ccc4000880c44ccccc0000e22e2ee22ee2e22ee2e22e2ea62e6ae24c0000c4004cc4000000c44c4cc40000e22e2ee22ee2e22ee2e2a62e2e2e6ae2c400004c004cc4008800c44c4c4c0000e22e2ee22ee2e22ee2e22e2ea62e6ae2cc8000c480ccc4008080c44ccc440000e22e2ee22ee2e22e6ae2a62ea62e6ae24480004c80ccc4008080c44c44cc0000e22e2ee22ee2e22e6ae22e2e2e2e6ae24c0000c4004cc4008800c44cc4c40000e22e2ee22ee2e22e6ae2a62ea62e6ae2c400004c004cc4000000c44cc44c0000e22e2ee22ee2e22e6ae22e2e2e2e6ae2cc8000c480ccc4000880c44c44440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at912 (j : Nat) (hl : 912 ≤ j) (hr : j < 912 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0xe2e2a62e2e2e6ae2cc8000c480ccc4008080c4c4cccc0000e22e2ee22ee2e22ee2e22e2ea62e6ae2c400004c004cc4008800c4c44cc40000e22e2ee22ee2e22ee2e2a62e2e2e6ae24c0000c4004cc4000000c4c44c4c0000e22e2ee22ee2e22ee2e22e2ea62e6ae24480004c80ccc4000880c4c4cc440000e22e2ee22ee2e22e6ae2a62ea62e6ae2cc8000c480ccc4000880c4c444cc0000e22e2ee22ee2e22e6ae22e2e2e2e6ae2c400004c004cc4000000c4c4c4c40000e22e2ee22ee2e22e6ae2a62ea62e6ae24c0000c4004cc4008800c4c4c44c0000e22e2ee22ee2e22e6ae22e2e2e2e6ae24480004c80ccc4008080c4c444440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at920 (j : Nat) (hl : 920 ≤ j) (hr : j < 920 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0xe2e2a62e2e2e6ae2c40080cc80ccc400880044cccccc0000e22e2ee22ee2e22ee2e22e2ea62e6ae2cc808044004cc400808044cc4cc40000e22e2ee22ee2e22ee2e2a62e2e2e6ae2448080cc004cc400088044cc4c4c0000e22e2ee22ee2e22ee2e22e2ea62e6ae24c00804480ccc400000044cccc440000e22e2ee22ee2e22e6ae2a62ea62e6ae2c40080cc80ccc400000044cc44cc0000e22e2ee22ee2e22e6ae22e2e2e2e6ae2cc808044004cc400088044ccc4c40000e22e2ee22ee2e22e6ae2a62ea62e6ae2448080cc004cc400808044ccc44c0000e22e2ee22ee2e22e6ae22e2e2e2e6ae24c00804480ccc400880044cc44440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at928 (j : Nat) (hl : 928 ≤ j) (hr : j < 928 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0x6ae22e2e2e2e6ae24c00804480ccc4008800cc44cccc0000e22e2ee22ee2e22e6ae2a62ea62e6ae2448080cc004cc4008080cc444cc40000e22e2ee22ee2e22e6ae22e2e2e2e6ae2cc808044004cc4000880cc444c4c0000e22e2ee22ee2e22e6ae2a62ea62e6ae2c40080cc80ccc4000000cc44cc440000e22e2ee22ee2e22ee2e22e2ea62e6ae24c00804480ccc4000000cc4444cc0000e22e2ee22ee2e22ee2e2a62e2e2e6ae2448080cc004cc4000880cc44c4c40000e22e2ee22ee2e22ee2e22e2ea62e6ae2cc808044004cc4008080cc44c44c0000e22e2ee22ee2e22ee2e2a62e2e2e6ae2c40080cc80ccc4008800cc4444440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at936 (j : Nat) (hl : 936 ≤ j) (hr : j < 936 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0x6ae22e2e2e2e6ae24480004c80ccc40080804c4ccccc0000e22e2ee22ee2e22e6ae2a62ea62e6ae24c0000c4004cc40088004c4c4cc40000e22e2ee22ee2e22e6ae22e2e2e2e6ae2c400004c004cc40000004c4c4c4c0000e22e2ee22ee2e22e6ae2a62ea62e6ae2cc8000c480ccc40008804c4ccc440000e22e2ee22ee2e22ee2e22e2ea62e6ae24480004c80ccc40008804c4c44cc0000e22e2ee22ee2e22ee2e2a62e2e2e6ae24c0000c4004cc40000004c4cc4c40000e22e2ee22ee2e22ee2e22e2ea62e6ae2c400004c004cc40088004c4cc44c0000e22e2ee22ee2e22ee2e2a62e2e2e6ae2cc8000c480ccc40080804c4c44440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at944 (j : Nat) (hl : 944 ≤ j) (hr : j < 944 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0x6ae22e2e2e2e6ae2cc8000c480ccc40008804cc4cccc0000e22e2ee22ee2e22e6ae2a62ea62e6ae2c400004c004cc40000004cc44cc40000e22e2ee22ee2e22e6ae22e2e2e2e6ae24c0000c4004cc40088004cc44c4c0000e22e2ee22ee2e22e6ae2a62ea62e6ae24480004c80ccc40080804cc4cc440000e22e2ee22ee2e22ee2e22e2ea62e6ae2cc8000c480ccc40080804cc444cc0000e22e2ee22ee2e22ee2e2a62e2e2e6ae2c400004c004cc40088004cc4c4c40000e22e2ee22ee2e22ee2e22e2ea62e6ae24c0000c4004cc40000004cc4c44c0000e22e2ee22ee2e22ee2e2a62e2e2e6ae24480004c80ccc40008804cc444440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at952 (j : Nat) (hl : 952 ≤ j) (hr : j < 952 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0x6ae22e2e2e2e6ae2c40080cc80ccc4000000cccccccc0000e22e2ee22ee2e22e6ae2a62ea62e6ae2cc808044004cc4000880cccc4cc40000e22e2ee22ee2e22e6ae22e2e2e2e6ae2448080cc004cc4008080cccc4c4c0000e22e2ee22ee2e22e6ae2a62ea62e6ae24c00804480ccc4008800cccccc440000e22e2ee22ee2e22ee2e22e2ea62e6ae2c40080cc80ccc4008800cccc44cc0000e22e2ee22ee2e22ee2e2a62e2e2e6ae2cc808044004cc4008080ccccc4c40000e22e2ee22ee2e22ee2e22e2ea62e6ae2448080cc004cc4000880ccccc44c0000e22e2ee22ee2e22ee2e2a62e2e2e6ae24c00804480ccc4000000cccc44440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at960 (j : Nat) (hl : 960 ≤ j) (hr : j < 960 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0x62e2ae2e262eeae24400004400cccc0000004444cccc0000e22e2ee22ee2e22e62e2262eae2eeae24c8000cc804ccc00088044444cc40000e22e2ee22ee2e22e62e2ae2e262eeae2c4800044804ccc00808044444c4c0000e22e2ee22ee2e22e62e2262eae2eeae2cc0000cc00cccc0088004444cc440000e22e2ee22ee2e22eeae2ae2eae2eeae24400004400cccc008800444444cc0000e22e2ee22ee2e22eeae2262e262eeae24c8000cc804ccc0080804444c4c40000e22e2ee22ee2e22eeae2ae2eae2eeae2c4800044804ccc0008804444c44c0000e22e2ee22ee2e22eeae2262e262eeae2cc0000cc00cccc000000444444440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at968 (j : Nat) (hl : 968 ≤ j) (hr : j < 968 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0x62e2ae2e262eeae24c80804c00cccc000880c44ccccc0000e22e2ee22ee2e22e62e2262eae2eeae2440080c4804ccc000000c44c4cc40000e22e2ee22ee2e22e62e2ae2e262eeae2cc00804c804ccc008800c44c4c4c0000e22e2ee22ee2e22e62e2262eae2eeae2c48080c400cccc008080c44ccc440000e22e2ee22ee2e22eeae2ae2eae2eeae24c80804c00cccc008080c44c44cc0000e22e2ee22ee2e22eeae2262e262eeae2440080c4804ccc008800c44cc4c40000e22e2ee22ee2e22eeae2ae2eae2eeae2cc00804c804ccc000000c44cc44c0000e22e2ee22ee2e22eeae2262e262eeae2c48080c400cccc000880c44c44440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at976 (j : Nat) (hl : 976 ≤ j) (hr : j < 976 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0x62e2ae2e262eeae2c48080c400cccc008080c4c4cccc0000e22e2ee22ee2e22e62e2262eae2eeae2cc00804c804ccc008800c4c44cc40000e22e2ee22ee2e22e62e2ae2e262eeae2440080c4804ccc000000c4c44c4c0000e22e2ee22ee2e22e62e2262eae2eeae24c80804c00cccc000880c4c4cc440000e22e2ee22ee2e22eeae2ae2eae2eeae2c48080c400cccc000880c4c444cc0000e22e2ee22ee2e22eeae2262e262eeae2cc00804c804ccc000000c4c4c4c40000e22e2ee22ee2e22eeae2ae2eae2eeae2440080c4804ccc008800c4c4c44c0000e22e2ee22ee2e22eeae2262e262eeae24c80804c00cccc008080c4c444440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at984 (j : Nat) (hl : 984 ≤ j) (hr : j < 984 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0x62e2ae2e262eeae2cc0000cc00cccc00880044cccccc0000e22e2ee22ee2e22e62e2262eae2eeae2c4800044804ccc00808044cc4cc40000e22e2ee22ee2e22e62e2ae2e262eeae24c8000cc804ccc00088044cc4c4c0000e22e2ee22ee2e22e62e2262eae2eeae24400004400cccc00000044cccc440000e22e2ee22ee2e22eeae2ae2eae2eeae2cc0000cc00cccc00000044cc44cc0000e22e2ee22ee2e22eeae2262e262eeae2c4800044804ccc00088044ccc4c40000e22e2ee22ee2e22eeae2ae2eae2eeae24c8000cc804ccc00808044ccc44c0000e22e2ee22ee2e22eeae2262e262eeae24400004400cccc00880044cc44440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at992 (j : Nat) (hl : 992 ≤ j) (hr : j < 992 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0xeae2262e262eeae24400004400cccc008800cc44cccc0000e22e2ee22ee2e22eeae2ae2eae2eeae24c8000cc804ccc008080cc444cc40000e22e2ee22ee2e22eeae2262e262eeae2c4800044804ccc000880cc444c4c0000e22e2ee22ee2e22eeae2ae2eae2eeae2cc0000cc00cccc000000cc44cc440000e22e2ee22ee2e22e62e2262eae2eeae24400004400cccc000000cc4444cc0000e22e2ee22ee2e22e62e2ae2e262eeae24c8000cc804ccc000880cc44c4c40000e22e2ee22ee2e22e62e2262eae2eeae2c4800044804ccc008080cc44c44c0000e22e2ee22ee2e22e62e2ae2e262eeae2cc0000cc00cccc008800cc4444440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at1000 (j : Nat) (hl : 1000 ≤ j) (hr : j < 1000 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0xeae2262e262eeae24c80804c00cccc0080804c4ccccc0000e22e2ee22ee2e22eeae2ae2eae2eeae2440080c4804ccc0088004c4c4cc40000e22e2ee22ee2e22eeae2262e262eeae2cc00804c804ccc0000004c4c4c4c0000e22e2ee22ee2e22eeae2ae2eae2eeae2c48080c400cccc0008804c4ccc440000e22e2ee22ee2e22e62e2262eae2eeae24c80804c00cccc0008804c4c44cc0000e22e2ee22ee2e22e62e2ae2e262eeae2440080c4804ccc0000004c4cc4c40000e22e2ee22ee2e22e62e2262eae2eeae2cc00804c804ccc0088004c4cc44c0000e22e2ee22ee2e22e62e2ae2e262eeae2c48080c400cccc0080804c4c44440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at1008 (j : Nat) (hl : 1008 ≤ j) (hr : j < 1008 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0xeae2262e262eeae2c48080c400cccc0008804cc4cccc0000e22e2ee22ee2e22eeae2ae2eae2eeae2cc00804c804ccc0000004cc44cc40000e22e2ee22ee2e22eeae2262e262eeae2440080c4804ccc0088004cc44c4c0000e22e2ee22ee2e22eeae2ae2eae2eeae24c80804c00cccc0080804cc4cc440000e22e2ee22ee2e22e62e2262eae2eeae2c48080c400cccc0080804cc444cc0000e22e2ee22ee2e22e62e2ae2e262eeae2cc00804c804ccc0088004cc4c4c40000e22e2ee22ee2e22e62e2262eae2eeae2440080c4804ccc0000004cc4c44c0000e22e2ee22ee2e22e62e2ae2e262eeae24c80804c00cccc0008804cc444440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part63at1016 (j : Nat) (hl : 1016 ≤ j) (hr : j < 1016 + 8) :
+    Dead config plan63 base63 j :=
+  Or.inl (chunk_ok (packed := 0xeae2262e262eeae2cc0000cc00cccc000000cccccccc0000e22e2ee22ee2e22eeae2ae2eae2eeae2c4800044804ccc000880cccc4cc40000e22e2ee22ee2e22eeae2262e262eeae24c8000cc804ccc008080cccc4c4c0000e22e2ee22ee2e22eeae2ae2eae2eeae24400004400cccc008800cccccc440000e22e2ee22ee2e22e62e2262eae2eeae2cc0000cc00cccc008800cccc44cc0000e22e2ee22ee2e22e62e2ae2e262eeae2c4800044804ccc008080ccccc4c40000e22e2ee22ee2e22e62e2262eae2eeae24c8000cc804ccc000880ccccc44c0000e22e2ee22ee2e22e62e2ae2e262eeae24400004400cccc000000cccc44440000e22e2ee22ee2e22e) (by decide +kernel) j hl hr)
+
+theorem seg63at896 (j : Nat) (hl : 896 ≤ j) (hr : j < 1024) :
+    Dead config plan63 base63 j := by
+  by_cases b896 : j < 904
+  · exact part63at896 j (by omega) b896
+  by_cases b904 : j < 912
+  · exact part63at904 j (by omega) b904
+  by_cases b912 : j < 920
+  · exact part63at912 j (by omega) b912
+  by_cases b920 : j < 928
+  · exact part63at920 j (by omega) b920
+  by_cases b928 : j < 936
+  · exact part63at928 j (by omega) b928
+  by_cases b936 : j < 944
+  · exact part63at936 j (by omega) b936
+  by_cases b944 : j < 952
+  · exact part63at944 j (by omega) b944
+  by_cases b952 : j < 960
+  · exact part63at952 j (by omega) b952
+  by_cases b960 : j < 968
+  · exact part63at960 j (by omega) b960
+  by_cases b968 : j < 976
+  · exact part63at968 j (by omega) b968
+  by_cases b976 : j < 984
+  · exact part63at976 j (by omega) b976
+  by_cases b984 : j < 992
+  · exact part63at984 j (by omega) b984
+  by_cases b992 : j < 1000
+  · exact part63at992 j (by omega) b992
+  by_cases b1000 : j < 1008
+  · exact part63at1000 j (by omega) b1000
+  by_cases b1008 : j < 1016
+  · exact part63at1008 j (by omega) b1008
+  exact part63at1016 j (by omega) hr
+
+end Binary73.Delta112.L44R12N30

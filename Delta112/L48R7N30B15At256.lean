@@ -1,0 +1,115 @@
+import Delta112.L48R7N30Group0
+
+namespace Binary73.Delta112.L48R7N30
+open L14 L22 L23 L27 L28 L35
+set_option maxRecDepth 8192
+set_option maxHeartbeats 5000000
+
+theorem part15at256 (j : Nat) (hl : 256 ≤ j) (hr : j < 256 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0x4400440eeeee66ea26eee228c0cc040e2ea62e244004400cccc00002ee2e22e044004406ee6e66ea26eee220c04c04062e262e2440044004cc400002ee2e22e84c00440eeeee66e22eeee228c0cc040626a62e2440044004c4c00002ee2e22e84c004406ee6e66e22eeee220c04c040e26262e244004400cc4400002ee2e22e0c4804406ee6e66e22eeee220c04c040e26262e24400440044cc00002ee2e22e0c480440eeeee66e22eeee228c0cc040626a62e244004400c4c400002ee2e22e8cc804406ee6e66ea26eee220c04c04062e262e244004400c44c00002ee2e22e8cc80440eeeee66ea26eee228c0cc040e2ea62e244004400444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at264 (j : Nat) (hl : 264 ≤ j) (hr : j < 264 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0x84c884406eeeee6ea26eee228c0cc0406262e2e2c4004c00cccc00002ee2e22e84c88440eee6ee6ea26eee220c04c040e26ae2e2c4004c004cc400002ee2e22e044884406eeeee6e22eeee228c0cc040e2e2e2e2c4004c004c4c00002ee2e22e04488440eee6ee6e22eeee220c04c04062eae2e2c4004c00cc4400002ee2e22e8cc08440eee6ee6e22eeee220c04c04062eae2e2c4004c0044cc00002ee2e22e8cc084406eeeee6e22eeee228c0cc040e2e2e2e2c4004c00c4c400002ee2e22e0c408440eee6ee6ea26eee220c04c040e26ae2e2c4004c00c44c00002ee2e22e0c4084406eeeee6ea26eee228c0cc0406262e2e2c4004c00444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at272 (j : Nat) (hl : 272 ≤ j) (hr : j < 272 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0x8cc00c40eee6ee6e22eeee228404c04062eae2e2c400c400cccc00002ee2e22e8cc00c406eeeee6e22eeee22040cc040e2e2e2e2c400c4004cc400002ee2e22e0c400c40eee6ee6ea26eee228404c040e26ae2e2c400c4004c4c00002ee2e22e0c400c406eeeee6ea26eee22040cc0406262e2e2c400c400cc4400002ee2e22e84c80c406eeeee6ea26eee22040cc0406262e2e2c400c40044cc00002ee2e22e84c80c40eee6ee6ea26eee228404c040e26ae2e2c400c400c4c400002ee2e22e04480c406eeeee6e22eeee22040cc040e2e2e2e2c400c400c44c00002ee2e22e04480c40eee6ee6e22eeee228404c04062eae2e2c400c400444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at280 (j : Nat) (hl : 280 ≤ j) (hr : j < 280 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0xc488c406ee6e66e22eeee228404c040e26262e24400cc00cccc00002ee2e22e0c488c40eeeee66e22eeee22040cc040626a62e24400cc004cc400002ee2e22e8cc88c406ee6e66ea26eee228404c04062e262e24400cc004c4c00002ee2e22e8cc88c40eeeee66ea26eee22040cc040e2ea62e24400cc00cc4400002ee2e22e04408c40eeeee66ea26eee22040cc040e2ea62e24400cc0044cc00002ee2e22e04408c406ee6e66ea26eee228404c04062e262e24400cc00c4c400002ee2e22e84c08c40eeeee66e22eeee22040cc040626a62e24400cc00c44c00002ee2e22e84c08c406ee6e66e22eeee228404c040e26262e24400cc00444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at288 (j : Nat) (hl : 288 ≤ j) (hr : j < 288 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0x844804406ee6e66e22eeee228404c040e26262e2cc004400cccc00002ee2e22e84480440eeeee66e22eeee22040cc040626a62e2cc0044004cc400002ee2e22e04c804406ee6e66ea26eee228404c04062e262e2cc0044004c4c00002ee2e22e04c80440eeeee66ea26eee22040cc040e2ea62e2cc004400cc4400002ee2e22e8c400440eeeee66ea26eee22040cc040e2ea62e2cc00440044cc00002ee2e22e8c4004406ee6e66ea26eee228404c04062e262e2cc004400c4c400002ee2e22e0cc00440eeeee66e22eeee22040cc040626a62e2cc004400c44c00002ee2e22e0cc004406ee6e66e22eeee228404c040e26262e2cc004400444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at296 (j : Nat) (hl : 296 ≤ j) (hr : j < 296 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0x4c08440eee6ee6e22eeee228404c04062eae2e24c004c00cccc00002ee2e22e04c084406eeeee6e22eeee22040cc040e2e2e2e24c004c004cc400002ee2e22e84408440eee6ee6ea26eee228404c040e26ae2e24c004c004c4c00002ee2e22e844084406eeeee6ea26eee22040cc0406262e2e24c004c00cc4400002ee2e22e0cc884406eeeee6ea26eee22040cc0406262e2e24c004c0044cc00002ee2e22e0cc88440eee6ee6ea26eee228404c040e26ae2e24c004c00c4c400002ee2e22e8c4884406eeeee6e22eeee22040cc040e2e2e2e24c004c00c44c00002ee2e22e8c488440eee6ee6e22eeee228404c04062eae2e24c004c00444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at304 (j : Nat) (hl : 304 ≤ j) (hr : j < 304 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0xcc80c406eeeee6ea26eee228c0cc0406262e2e24c00c400cccc00002ee2e22e0cc80c40eee6ee6ea26eee220c04c040e26ae2e24c00c4004cc400002ee2e22e8c480c406eeeee6e22eeee228c0cc040e2e2e2e24c00c4004c4c00002ee2e22e8c480c40eee6ee6e22eeee220c04c04062eae2e24c00c400cc4400002ee2e22e04c00c40eee6ee6e22eeee220c04c04062eae2e24c00c40044cc00002ee2e22e04c00c406eeeee6e22eeee228c0cc040e2e2e2e24c00c400c4c400002ee2e22e84400c40eee6ee6ea26eee220c04c040e26ae2e24c00c400c44c00002ee2e22e84400c406eeeee6ea26eee228c0cc0406262e2e24c00c400444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at312 (j : Nat) (hl : 312 ≤ j) (hr : j < 312 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0x8c408c40eeeee66ea26eee228c0cc040e2ea62e2cc00cc00cccc00002ee2e22e8c408c406ee6e66ea26eee220c04c04062e262e2cc00cc004cc400002ee2e22e0cc08c40eeeee66e22eeee228c0cc040626a62e2cc00cc004c4c00002ee2e22e0cc08c406ee6e66e22eeee220c04c040e26262e2cc00cc00cc4400002ee2e22e84488c406ee6e66e22eeee220c04c040e26262e2cc00cc0044cc00002ee2e22e84488c40eeeee66e22eeee228c0cc040626a62e2cc00cc00c4c400002ee2e22e04c88c406ee6e66ea26eee220c04c04062e262e2cc00cc00c44c00002ee2e22e04c88c40eeeee66ea26eee228c0cc040e2ea62e2cc00cc00444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at320 (j : Nat) (hl : 320 ≤ j) (hr : j < 320 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0x4c88c40eeeee66ea26eee228c0cc040e262eae244004400cccc00002ee2e22e04c88c406ee6e66ea26eee220c04c040626aeae2440044004cc400002ee2e22e84488c40eeeee66e22eeee228c0cc04062e2eae2440044004c4c00002ee2e22e84488c406ee6e66e22eeee220c04c040e2eaeae244004400cc4400002ee2e22e0cc08c406ee6e66e22eeee220c04c040e2eaeae24400440044cc00002ee2e22e0cc08c40eeeee66e22eeee228c0cc04062e2eae244004400c4c400002ee2e22e8c408c406ee6e66ea26eee220c04c040626aeae244004400c44c00002ee2e22e8c408c40eeeee66ea26eee228c0cc040e262eae244004400444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at328 (j : Nat) (hl : 328 ≤ j) (hr : j < 328 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0x84400c406eeeee6ea26eee228c0cc04062ea6ae2c4004c00cccc00002ee2e22e84400c40eee6ee6ea26eee220c04c040e2e26ae2c4004c004cc400002ee2e22e04c00c406eeeee6e22eeee228c0cc040e26a6ae2c4004c004c4c00002ee2e22e04c00c40eee6ee6e22eeee220c04c04062626ae2c4004c00cc4400002ee2e22e8c480c40eee6ee6e22eeee220c04c04062626ae2c4004c0044cc00002ee2e22e8c480c406eeeee6e22eeee228c0cc040e26a6ae2c4004c00c4c400002ee2e22e0cc80c40eee6ee6ea26eee220c04c040e2e26ae2c4004c00c44c00002ee2e22e0cc80c406eeeee6ea26eee228c0cc04062ea6ae2c4004c00444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at336 (j : Nat) (hl : 336 ≤ j) (hr : j < 336 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0x8c488440eee6ee6e22eeee228404c04062626ae2c400c400cccc00002ee2e22e8c4884406eeeee6e22eeee22040cc040e26a6ae2c400c4004cc400002ee2e22e0cc88440eee6ee6ea26eee228404c040e2e26ae2c400c4004c4c00002ee2e22e0cc884406eeeee6ea26eee22040cc04062ea6ae2c400c400cc4400002ee2e22e844084406eeeee6ea26eee22040cc04062ea6ae2c400c40044cc00002ee2e22e84408440eee6ee6ea26eee228404c040e2e26ae2c400c400c4c400002ee2e22e04c084406eeeee6e22eeee22040cc040e26a6ae2c400c400c44c00002ee2e22e04c08440eee6ee6e22eeee228404c04062626ae2c400c400444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at344 (j : Nat) (hl : 344 ≤ j) (hr : j < 344 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0xcc004406ee6e66e22eeee228404c040e2eaeae24400cc00cccc00002ee2e22e0cc00440eeeee66e22eeee22040cc04062e2eae24400cc004cc400002ee2e22e8c4004406ee6e66ea26eee228404c040626aeae24400cc004c4c00002ee2e22e8c400440eeeee66ea26eee22040cc040e262eae24400cc00cc4400002ee2e22e04c80440eeeee66ea26eee22040cc040e262eae24400cc0044cc00002ee2e22e04c804406ee6e66ea26eee228404c040626aeae24400cc00c4c400002ee2e22e84480440eeeee66e22eeee22040cc04062e2eae24400cc00c44c00002ee2e22e844804406ee6e66e22eeee228404c040e2eaeae24400cc00444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at352 (j : Nat) (hl : 352 ≤ j) (hr : j < 352 + 8) :
+    Dead config plan15 base15 j :=
+  by
+  interval_cases j
+  · exact Or.inl ⟨0xc488c406ee6e66e22eeee228404c040e2eaeae2cc004400444400002ee2e22e, by decide +kernel⟩
+  · exact Or.inl ⟨0xc488c40eeeee66e22eeee22040cc04062e2eae2cc004400c44c00002ee2e22e, by decide +kernel⟩
+  · exact Or.inr ⟨0x8cc88c406ee6e66ea26eee228404c040626aeae2cc004400c4c400002ee2e22e, [31, 39, 59, 60, 63], 0x80000000000000000000001000000000002000001001040, by decide +kernel, by decide +kernel⟩
+  · exact Or.inl ⟨0x8cc88c40eeeee66ea26eee22040cc040e262eae2cc00440044cc00002ee2e22e, by decide +kernel⟩
+  · exact Or.inl ⟨0x4408c40eeeee66ea26eee22040cc040e262eae2cc004400cc4400002ee2e22e, by decide +kernel⟩
+  · exact Or.inl ⟨0x4408c406ee6e66ea26eee228404c040626aeae2cc0044004c4c00002ee2e22e, by decide +kernel⟩
+  · exact Or.inl ⟨0x84c08c40eeeee66e22eeee22040cc04062e2eae2cc0044004cc400002ee2e22e, by decide +kernel⟩
+  · exact Or.inl ⟨0x84c08c406ee6e66e22eeee228404c040e2eaeae2cc004400cccc00002ee2e22e, by decide +kernel⟩
+
+theorem part15at360 (j : Nat) (hl : 360 ≤ j) (hr : j < 360 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0x4480c40eee6ee6e22eeee228404c04062626ae24c004c00cccc00002ee2e22e04480c406eeeee6e22eeee22040cc040e26a6ae24c004c004cc400002ee2e22e84c80c40eee6ee6ea26eee228404c040e2e26ae24c004c004c4c00002ee2e22e84c80c406eeeee6ea26eee22040cc04062ea6ae24c004c00cc4400002ee2e22e0c400c406eeeee6ea26eee22040cc04062ea6ae24c004c0044cc00002ee2e22e0c400c40eee6ee6ea26eee228404c040e2e26ae24c004c00c4c400002ee2e22e8cc00c406eeeee6e22eeee22040cc040e26a6ae24c004c00c44c00002ee2e22e8cc00c40eee6ee6e22eeee228404c04062626ae24c004c00444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at368 (j : Nat) (hl : 368 ≤ j) (hr : j < 368 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0xc4084406eeeee6ea26eee228c0cc04062ea6ae24c00c400cccc00002ee2e22e0c408440eee6ee6ea26eee220c04c040e2e26ae24c00c4004cc400002ee2e22e8cc084406eeeee6e22eeee228c0cc040e26a6ae24c00c4004c4c00002ee2e22e8cc08440eee6ee6e22eeee220c04c04062626ae24c00c400cc4400002ee2e22e04488440eee6ee6e22eeee220c04c04062626ae24c00c40044cc00002ee2e22e044884406eeeee6e22eeee228c0cc040e26a6ae24c00c400c4c400002ee2e22e84c88440eee6ee6ea26eee220c04c040e2e26ae24c00c400c44c00002ee2e22e84c884406eeeee6ea26eee228c0cc04062ea6ae24c00c400444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part15at376 (j : Nat) (hl : 376 ≤ j) (hr : j < 376 + 8) :
+    Dead config plan15 base15 j :=
+  Or.inl (chunk_ok (packed := 0x8cc80440eeeee66ea26eee228c0cc040e262eae2cc00cc00cccc00002ee2e22e8cc804406ee6e66ea26eee220c04c040626aeae2cc00cc004cc400002ee2e22e0c480440eeeee66e22eeee228c0cc04062e2eae2cc00cc004c4c00002ee2e22e0c4804406ee6e66e22eeee220c04c040e2eaeae2cc00cc00cc4400002ee2e22e84c004406ee6e66e22eeee220c04c040e2eaeae2cc00cc0044cc00002ee2e22e84c00440eeeee66e22eeee228c0cc04062e2eae2cc00cc00c4c400002ee2e22e044004406ee6e66ea26eee220c04c040626aeae2cc00cc00c44c00002ee2e22e04400440eeeee66ea26eee228c0cc040e262eae2cc00cc00444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem seg15at256 (j : Nat) (hl : 256 ≤ j) (hr : j < 384) :
+    Dead config plan15 base15 j := by
+  by_cases b256 : j < 264
+  · exact part15at256 j (by omega) b256
+  by_cases b264 : j < 272
+  · exact part15at264 j (by omega) b264
+  by_cases b272 : j < 280
+  · exact part15at272 j (by omega) b272
+  by_cases b280 : j < 288
+  · exact part15at280 j (by omega) b280
+  by_cases b288 : j < 296
+  · exact part15at288 j (by omega) b288
+  by_cases b296 : j < 304
+  · exact part15at296 j (by omega) b296
+  by_cases b304 : j < 312
+  · exact part15at304 j (by omega) b304
+  by_cases b312 : j < 320
+  · exact part15at312 j (by omega) b312
+  by_cases b320 : j < 328
+  · exact part15at320 j (by omega) b320
+  by_cases b328 : j < 336
+  · exact part15at328 j (by omega) b328
+  by_cases b336 : j < 344
+  · exact part15at336 j (by omega) b336
+  by_cases b344 : j < 352
+  · exact part15at344 j (by omega) b344
+  by_cases b352 : j < 360
+  · exact part15at352 j (by omega) b352
+  by_cases b360 : j < 368
+  · exact part15at360 j (by omega) b360
+  by_cases b368 : j < 376
+  · exact part15at368 j (by omega) b368
+  exact part15at376 j (by omega) hr
+
+end Binary73.Delta112.L48R7N30

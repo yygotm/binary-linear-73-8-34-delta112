@@ -1,0 +1,50 @@
+import Delta112.L81B4
+import Delta112.L81B5
+import Delta112.L81B7
+import Delta112.L81B8
+import Delta112.L81B9
+import Delta112.L82R35
+import Delta112.L83B5
+import Delta112.L83B6
+import Delta112.L83B7
+import Delta112.L83B8
+import Delta112.L84R34
+import Delta112.L84R44
+import Delta112.L84R49
+import Delta112.L84R50
+import Delta112.L84R51
+import Delta112.L87Cases
+namespace Binary73.Delta112.L87B1
+open L87
+set_option maxRecDepth 8192
+set_option maxHeartbeats 8000000
+def caps : List Nat := [0x6222111133334000551122222222111133332222404011114000111111110000, 0x4422113333112200331122402240331133332222404011114000111111110000, 0x5562621140333300403333001122221140111100114040111140401100111100, 0x5544441140111100223311003322401122331100332240111140401100111100, 0x3344621122113300403333001122221122331100332240111140401100111100, 0x5544441140111100403333001122221140333300112222111140401100111100, 0x5562621122113300221133001122221140111100332240113322401100111100, 0x4422113333112200624033113311220062223333111140004000111111110000, 0x4220133113314220424213133131202044221133331122004000111111110000, 0x6222515133334000551122222222111133332222000011114000111111110000, 0x6240335133512200553300222200331133332222000011114000111111110000, 0x6442315333512200351320022200331135312020000011112020313111110000, 0x4220315351332200351320022200331153132020222211112020313111110000, 0x4242313133334000351302200022331153310220220033112020313111110000, 0x4442333131334200333100022022131133132202200031114020113131112000, 0x5540223322331100445133223322001144515100510000111100001100111100, 0x3340403340333300225151225122221144515100510000111100001100111100, 0x5342421320313120425353023120203144515100510000111100001100111100, 0x3340403340333300443333005122221122333322510000111100001100111100, 0x5522221140333300225151225122221122333322510000111100001100111100, 0x3520421342133120425331205302203122333322510000111100001100111100, 0x5540401140111100445133223322001144513322332200111100001100111100, 0x3340221122113300225151225122221144513322332200111100001100111100, 0x3520421342133120243131203120203144513322332200111100001100111100]
+theorem rejectAll (a : Nat) (ha : a ∈ caps) : Kill 64 a := by
+  simp only [caps,List.mem_cons,List.not_mem_nil,or_false] at ha
+  rcases ha with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact L87.combine L81B5.C34N28.no (.inl L84R34.C34N24.no)
+  · exact L87.combine L81B5.C35N28.no (.inl L82R35.C35N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B6.C37N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B7.C38N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B5.C39N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B6.C40N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B6.C41N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B8.C43N24.no)
+  · exact L87.combine L81B4.C44N28.no (.inl L84R44.C44N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B8.C46N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B6.C47N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B7.C48N24.no)
+  · exact L87.combine L81B9.C49N28.no (.inl L84R49.C49N24.no)
+  · exact L87.combine L81B7.C50N28.no (.inl L84R50.C50N24.no)
+  · exact L87.combine L81B8.C51N28.no (.inl L84R51.C51N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B8.C53N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B5.C54N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B6.C55N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B7.C56N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B7.C57N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B8.C58N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B5.C59N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B7.C60N24.no)
+  · exact L87.combine (zero (by decide +kernel) (by decide)) (.inl L83B6.C61N24.no)
+#print axioms rejectAll
+end Binary73.Delta112.L87B1

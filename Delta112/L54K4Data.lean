@@ -1,0 +1,22 @@
+import Delta112.L53Table
+
+namespace Binary73.Delta112.L53
+open L14 L51
+set_option maxRecDepth 8192
+set_option maxHeartbeats 6000000
+
+def xs4 : List J := [24, 40, 20, 36, 18, 34, 17, 33]
+theorem layout4 : layout rows (xs4 ++ seeds 4) = true := by decide +kernel
+theorem n4 : 2^xs4.length = 256 := by decide +kernel
+def move4x0 : Move 4 := makeMove 4 0xffef7cefae78df6d74cf2c707de75c6da6585d65544d2450beeb6caeaa689e69648e28603ce34c2ca2481c61440c2040 0xffef7cefae78df6d74cf2c707de75c6da6585d65544d2450beeb6caeaa689e69648e28603ce34c2ca2481c61440c2040 (by decide +kernel)
+def move4x1 : Move 4 := makeMove 4 0xffef7cdf6d74efae78cf2c70beeb6c9e6964aeaa688e28607de75c5d65546da6584d24503ce34c1c61442ca2480c2040 0xffef7cdf6d74efae78cf2c70beeb6c9e6964aeaa688e28607de75c5d65546da6584d24503ce34c1c61442ca2480c2040 (by decide +kernel)
+def move4x2 : Move 4 := makeMove 4 0xffeefaf7ce78df6cf2d74c70beeaeab6ca689e68e29648607de6da75c6585d64d25544503ce2ca34c2481c60c2144040 0xffeefaf7ce78df6cf2d74c70beeaeab6ca689e68e29648607de6da75c6585d64d25544503ce2ca34c2481c60c2144040 (by decide +kernel)
+def move4x3 : Move 4 := makeMove 4 0xdfdef1fb4cb8ff5cf9dbceb05dd6d17944987d54d959c6909edae1ba48a8be58e99acaa01cd2c13840883c50c918c280 0xdfbfb2f71d38ff3dbad79f305db7927515187d359a5597109ebba2b61928be39aa969b201cb3823411083c318a149300 (by decide +kernel)
+def move4x4 : Move 4 := makeMove 4 0xefdfb8ff9ebcdf1cb4cf5db06dd7987d969c5d14944d5590aedba8be9aac9e18a48e59a02cd3883c928c1c10840c5180 0xefdfb8ff9ebcdf1cb4cf5db06dd7987d969c5d14944d5590aedba8be9aac9e18a48e59a02cd3883c928c1c10840c5180 (by decide +kernel)
+def move4x5 : Move 4 := makeMove 4 0xffeefadf6cf2f7ce78d74c70beeaea9e68e2b6ca689648607de6da5d64d275c6585544503ce2ca1c60c234c248144040 0xffedf6f7cd74efacf2e78c70bee9e6b6c964aea8e2a688607de5d675c5546da4d26584503ce1c634c1442ca0c2248040 (by decide +kernel)
+def move4x6 : Move 4 := makeMove 4 0xdfdef1fb4cb8ff5cf9dbceb09edae1ba48a8be58e99acaa05dd6d17944987d54d959c6901cd2c13840883c50c918c280 0xdfbfb2f71d38ff3dbad79f309ebba2b61928be39aa969b205db7927515187d359a5597101cb3823411083c318a149300 (by decide +kernel)
+def move4x7 : Move 4 := makeMove 4 0xffdfbcef9eb8df5db4cf1cb0bedbacae9aa89e59a48e18a07dd79c6d96985d55944d14903cd38c2c92881c51840c1080 0xffdfbcef9eb8df5db4cf1cb0bedbacae9aa89e59a48e18a07dd79c6d96985d55944d14903cd38c2c92881c51840c1080 (by decide +kernel)
+def move4x8 : Move 4 := makeMove 4 0xf7effcef8e7adf4d76c72cf075e7dc6d865a5d45564524d0b6ebecae8a6a9e49668628e034e3cc2c824a1c41460420c0 0xf7effcef8e7adf4d76c72cf075e7dc6d865a5d45564524d0b6ebecae8a6a9e49668628e034e3cc2c824a1c41460420c0 (by decide +kernel)
+def move4x9 : Move 4 := makeMove 4 0xf7eef8df4c72ffce7ad76cf0b6eae89e4862beca6a9668e075e6d85d44527dc65a5564d034e2c81c40423cc24a1460c0 0xdfeff6f74d7cef2cfac78e709eebe6b6496cae28ea868a605de7d675455c6d24da4586501ce3c634414c2c20ca048240 (by decide +kernel)
+
+end Binary73.Delta112.L53

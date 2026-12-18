@@ -1,0 +1,16 @@
+import Delta112.L31R2Data
+
+namespace Binary73.Delta112.L31R2
+open L14 L22 L23 L27 L28
+set_option maxRecDepth 8192
+set_option maxHeartbeats 5000000
+
+theorem part0at0 (j : Nat) (hl : 0 ≤ j) (hr : j < 0 + 8) :
+    Excluded config plan0 base0 j :=
+  chunk_ok (packed := 0x2ee200000000e22e0000e22e2ee200000000e22e2ee200002ee200000000e22ea6e200000000e22e8800e22e2ee200008800e22e2ee20000a6e200000000e22ea6e200008800e22e0000e22e2ee200008800e22ea6e200002ee200000000e22e2ee200008800e22e8800e22e2ee200000000e22ea6e20000a6e200000000e22ea6e200008800e22e8800e22ea6e200000000e22e2ee200002ee200000000e22e2ee200008800e22e0000e22ea6e200008800e22e2ee20000a6e200000000e22e2ee200000000e22e8800e22ea6e200008800e22ea6e200002ee200000000e22ea6e200000000e22e0000e22ea6e200000000e22ea6e20000a6e200000000e22e) (by decide +kernel) j hl hr
+
+theorem seg0at0 (j : Nat) (hl : 0 ≤ j) (hr : j < 8) :
+    Excluded config plan0 base0 j := by
+  exact part0at0 j (by omega) hr
+
+end Binary73.Delta112.L31R2

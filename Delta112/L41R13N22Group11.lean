@@ -1,0 +1,136 @@
+import Delta112.L41R13N22Data
+
+namespace Binary73.Delta112.L41R13N22
+open L14 L22 L23 L27 L28 L35
+set_option maxRecDepth 8192
+set_option maxHeartbeats 5000000
+
+def base352 : Nat := 0x4444044004400000000004404004000026626666222226622662222222226226
+theorem start352 : test config stage 3 4 (start config) 352 base352 = true := by decide +kernel
+theorem bad352 : bad config 8 base352 = true := by decide +kernel
+
+def base353 : Nat := 0x404044044000000404004400044000066226666626226626622222262626226
+theorem start353 : test config stage 3 4 (start config) 353 base353 = true := by decide +kernel
+theorem bad353 : bad config 8 base353 = true := by decide +kernel
+
+def base354 : Nat := 0x44044040400000440004400404000062626666662226626262222266226226
+theorem start354 : test config stage 3 4 (start config) 354 base354 = true := by decide +kernel
+theorem bad354 : bad config 8 base354 = true := by decide +kernel
+
+def base355 : Nat := 0x4004044000000000044004404444000022226666266226622222222226626226
+theorem start355 : test config stage 3 4 (start config) 355 base355 = true := by decide +kernel
+theorem bad355 : bad config 8 base355 = true := by decide +kernel
+
+def base356 : Nat := 0x404440004400000404044004004000066222626222226626622626222226226
+theorem start356 : test config stage 3 4 (start config) 356 base356 = true := by decide +kernel
+theorem bad356 : bad config 8 base356 = true := by decide +kernel
+
+def base357 : Nat := 0x4444440044000000000044000044000026622626626226622662626262626226
+theorem start357 : test config stage 3 4 (start config) 357 base357 = true := by decide +kernel
+theorem bad357 : bad config 8 base357 = true := by decide +kernel
+
+def base358 : Nat := 0x4004440040400000044044000404000022222626662226622222626266226226
+theorem start358 : test config stage 3 4 (start config) 358 base358 = true := by decide +kernel
+theorem bad358 : bad config 8 base358 = true := by decide +kernel
+
+def base359 : Nat := 0x44440000000000440044004444000062622626266226626262626226626226
+theorem start359 : test config stage 3 4 (start config) 359 base359 = true := by decide +kernel
+theorem bad359 : bad config 8 base359 = true := by decide +kernel
+
+def base360 : Nat := 0x44404004400000440040404004000062622266222226626262662222226226
+theorem start360 : test config stage 3 4 (start config) 360 base360 = true := by decide +kernel
+theorem bad360 : bad config 8 base360 = true := by decide +kernel
+
+def base361 : Nat := 0x4004404044000000044040400044000022222266626226622222662262626226
+theorem start361 : test config stage 3 4 (start config) 361 base361 = true := by decide +kernel
+theorem bad361 : bad config 8 base361 = true := by decide +kernel
+
+def base362 : Nat := 0x4444404040400000000040400404000026622266662226622662662266226226
+theorem start362 : test config stage 3 4 (start config) 362 base362 = true := by decide +kernel
+theorem bad362 : bad config 8 base362 = true := by decide +kernel
+
+def base363 : Nat := 0x404404000000000404040404444000066222266266226626622662226626226
+theorem start363 : test config stage 3 4 (start config) 363 base363 = true := by decide +kernel
+theorem bad363 : bad config 8 base363 = true := by decide +kernel
+
+def base364 : Nat := 0x4004000004400000044000004004000022226226222226622222266222226226
+theorem start364 : test config stage 3 4 (start config) 364 base364 = true := by decide +kernel
+theorem bad364 : bad config 8 base364 = true := by decide +kernel
+
+def base365 : Nat := 0x44000044000000440000000044000062626226626226626262266262626226
+theorem start365 : test config stage 3 4 (start config) 365 base365 = true := by decide +kernel
+theorem bad365 : bad config 8 base365 = true := by decide +kernel
+
+def base366 : Nat := 0x404000040400000404000000404000066226226662226626622266266226226
+theorem start366 : test config stage 3 4 (start config) 366 base366 = true := by decide +kernel
+theorem bad366 : bad config 8 base366 = true := by decide +kernel
+
+def base367 : Nat := 0x4444000000000000000000004444000026626226266226622662266226626226
+theorem start367 : test config stage 3 4 (start config) 367 base367 = true := by decide +kernel
+theorem breach367 : L38.breach config base367 0x444400000000000000000000444400002ee2e22e2ee22ee22ee22ee22ee2e226 (0,[1, 2, 4, 8]) = true := by decide +kernel
+
+def base368 : Nat := 0x44004400000000040044004000026622222222226626226222222226226
+theorem start368 : test config stage 3 4 (start config) 368 base368 = true := by decide +kernel
+theorem bad368 : bad config 8 base368 = true := by decide +kernel
+
+def base369 : Nat := 0x4040044044000000404040040044000066222222626226622266222262626226
+theorem start369 : test config stage 3 4 (start config) 369 base369 = true := by decide +kernel
+theorem bad369 : bad config 8 base369 = true := by decide +kernel
+
+def base370 : Nat := 0x4400044040400000440040040404000062622222662226622626222266226226
+theorem start370 : test config stage 3 4 (start config) 370 base370 = true := by decide +kernel
+theorem bad370 : bad config 8 base370 = true := by decide +kernel
+
+def base371 : Nat := 0x440044000000000044040044444000022222222266226626666222226626226
+theorem start371 : test config stage 3 4 (start config) 371 base371 = true := by decide +kernel
+theorem bad371 : bad config 8 base371 = true := by decide +kernel
+
+def base372 : Nat := 0x4040440004400000404000444004000066226262222226622266626222226226
+theorem start372 : test config stage 3 4 (start config) 372 base372 = true := by decide +kernel
+theorem bad372 : bad config 8 base372 = true := by decide +kernel
+
+def base373 : Nat := 0x440044000000000000440044000026626262626226626226626262626226
+theorem start373 : test config stage 3 4 (start config) 373 base373 = true := by decide +kernel
+theorem bad373 : bad config 8 base373 = true := by decide +kernel
+
+def base374 : Nat := 0x440440040400000044000440404000022226262662226626666626266226226
+theorem start374 : test config stage 3 4 (start config) 374 base374 = true := by decide +kernel
+theorem bad374 : bad config 8 base374 = true := by decide +kernel
+
+def base375 : Nat := 0x4400440000000000440000444444000062626262266226622626626226626226
+theorem start375 : test config stage 3 4 (start config) 375 base375 = true := by decide +kernel
+theorem bad375 : bad config 8 base375 = true := by decide +kernel
+
+def base376 : Nat := 0x4400404004400000440004044004000062626622222226622626662222226226
+theorem start376 : test config stage 3 4 (start config) 376 base376 = true := by decide +kernel
+theorem bad376 : bad config 8 base376 = true := by decide +kernel
+
+def base377 : Nat := 0x440404044000000044004040044000022226622626226626666662262626226
+theorem start377 : test config stage 3 4 (start config) 377 base377 = true := by decide +kernel
+theorem bad377 : bad config 8 base377 = true := by decide +kernel
+
+def base378 : Nat := 0x404040400000000004040404000026626622662226626226662266226226
+theorem start378 : test config stage 3 4 (start config) 378 base378 = true := by decide +kernel
+theorem bad378 : bad config 8 base378 = true := by decide +kernel
+
+def base379 : Nat := 0x4040404000000000404004044444000066226622266226622266662226626226
+theorem start379 : test config stage 3 4 (start config) 379 base379 = true := by decide +kernel
+theorem bad379 : bad config 8 base379 = true := by decide +kernel
+
+def base380 : Nat := 0x440000004400000044044444004000022222662222226626666266222226226
+theorem start380 : test config stage 3 4 (start config) 380 base380 = true := by decide +kernel
+theorem bad380 : bad config 8 base380 = true := by decide +kernel
+
+def base381 : Nat := 0x4400000044000000440044440044000062622662626226622626266262626226
+theorem start381 : test config stage 3 4 (start config) 381 base381 = true := by decide +kernel
+theorem bad381 : bad config 8 base381 = true := by decide +kernel
+
+def base382 : Nat := 0x4040000040400000404044440404000066222662662226622266266266226226
+theorem start382 : test config stage 3 4 (start config) 382 base382 = true := by decide +kernel
+theorem bad382 : bad config 8 base382 = true := by decide +kernel
+
+def base383 : Nat := 0x44444444000026622662266226626226266226626226
+theorem start383 : test config stage 3 4 (start config) 383 base383 = true := by decide +kernel
+theorem breach383 : L38.breach config base383 0x4444444400002ee22ee22ee22ee2e22e2ee22ee2e226 (0,[1, 2, 4, 8]) = true := by decide +kernel
+
+end Binary73.Delta112.L41R13N22

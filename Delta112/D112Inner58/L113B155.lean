@@ -1,0 +1,441 @@
+import Delta112.L106Check
+namespace Binary73.Delta112.L113B155
+open L14 L27 L77 L81 L82
+set_option maxRecDepth 32768
+set_option maxHeartbeats 80000000
+
+namespace C906N22
+def piv : List (J × J) := [(3, 2), (5, 4), (8, 8), (16, 16), (33, 7)]
+def c : Cell := ⟨0,0x3403433012212152504101105441011043307403211212210114100101101000,22,piv.map Prod.fst⟩
+def p : Plan := ⟨[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 15, 16, 25, 28, 32, 33, 35, 40, 43, 46, 56, 61], [17, 18],
+  [(1, [1, 2, 4]), (0, [1, 2, 8]), (1, [1, 2, 32]), (3, [1, 4, 8]), (0, [1, 8, 32]), (3, [1, 8, 32]), (2, [1, 12, 32]), (2, [2, 4, 8]), (3, [2, 4, 8]), (10, [2, 4, 32]), (11, [2, 4, 32]), (8, [4, 8, 32]), (9, [4, 8, 32]), (10, [4, 8, 32]), (11, [4, 8, 32]), (9, [5, 9, 16]), (9, [9, 16, 33]), (12, [9, 16, 33]), (1, [1, 4, 16]), (1, [1, 8, 16]), (4, [1, 8, 16]), (1, [1, 16, 32]), (4, [1, 16, 32]), (8, [1, 16, 32]), (13, [1, 16, 32]), (0, [1, 2, 16]), (0, [2, 4, 16]), (1, [2, 4, 16]), (0, [2, 8, 16]), (1, [2, 8, 16]), (4, [2, 8, 16]), (5, [2, 8, 16]), (0, [2, 16, 32]), (1, [2, 16, 32]), (4, [2, 16, 32]), (5, [2, 16, 32]), (8, [2, 16, 32]), (9, [2, 16, 32]), (12, [2, 16, 32]), (13, [2, 16, 32])]⟩
+theorem layout : planOK 3 p = true := by decide +kernel
+theorem count : 2^p.free.length = 4 := by decide +kernel
+def t0 : Nat := 0x2006062060020260600202602006062006202006026060020260600206202006
+theorem first0 : branchOK c p 0 t0 = true := by decide +kernel
+theorem gap0 : breach c t0 0x20060620e0020260600202e0200e0e200620200602e0e00202e0e0020e202006 (0,[1, 2, 4, 16]) = true := by decide +kernel
+def t1 : Nat := 0x2402466020420664600202602006062046602402066420420260600206202006
+theorem first1 : branchOK c p 1 t1 = true := by decide +kernel
+theorem gap1 : breach c t1 0x2402466020420e64600202e0200e0e20466024020ee4204202e0e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t2 : Nat := 0x6406422024024660600202602006062042206406466024020260600206202006
+theorem first2 : branchOK c p 2 t2 = true := by decide +kernel
+theorem gap2 : breach c t2 0x6406422024024e60600202e0200e0e20422064064ee0240202e0e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t3 : Nat := 0x6002026064424264600202602006062002606002426464420260600206202006
+theorem first3 : branchOK c p 3 t3 = true := by decide +kernel
+theorem gap3 : breach c t3 0x60020260e4424264600202e0200e0e200260600242e4e44202e0e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+
+theorem no : Reject 0x3403433012212152504101105441011043307403211212210114100101101000 22 := by
+  apply L81.close piv (by decide +kernel)
+  apply exhaust (c := c) p layout
+  intro i hi P h he
+  rw [count] at hi
+  by_cases h0 : i < 1
+  · have eq : i = 0 := by omega
+    subst i
+    exact face_bad h (he _ first0) _ _ gap0
+  by_cases h1 : i < 2
+  · have eq : i = 1 := by omega
+    subst i
+    exact face_bad h (he _ first1) _ _ gap1
+  by_cases h2 : i < 3
+  · have eq : i = 2 := by omega
+    subst i
+    exact face_bad h (he _ first2) _ _ gap2
+  have eq : i = 3 := by omega
+  subst i
+  exact face_bad h (he _ first3) _ _ gap3
+end C906N22
+
+namespace C907N22
+def piv : List (J × J) := [(3, 2), (5, 4), (8, 8), (16, 16), (33, 7)]
+def c : Cell := ⟨0,0x1401411032234150544101107223011063325401011014012332100101101000,22,piv.map Prod.fst⟩
+def p : Plan := ⟨[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 16, 17, 20, 23, 25, 32, 33, 35, 40, 43, 48, 56, 61], [12],
+  [(1, [1, 2, 4]), (0, [1, 2, 8]), (1, [1, 2, 32]), (0, [1, 4, 16]), (1, [1, 6, 16]), (1, [1, 8, 16]), (0, [1, 8, 32]), (3, [1, 8, 32]), (0, [1, 16, 32]), (8, [1, 16, 32]), (1, [1, 20, 40]), (4, [2, 4, 16]), (5, [2, 4, 16]), (0, [2, 8, 16]), (1, [2, 8, 16]), (0, [2, 16, 32]), (1, [2, 16, 32]), (8, [2, 16, 32]), (9, [2, 16, 32]), (0, [2, 20, 40]), (1, [2, 20, 40]), (16, [4, 16, 40]), (17, [4, 16, 40]), (18, [4, 16, 40]), (19, [4, 16, 40]), (0, [1, 4, 8]), (0, [2, 4, 8]), (1, [2, 4, 8]), (0, [4, 8, 16]), (1, [4, 8, 16]), (2, [4, 8, 16]), (3, [4, 8, 16]), (8, [4, 8, 32]), (9, [4, 8, 32]), (10, [4, 8, 32]), (11, [4, 8, 32]), (24, [4, 8, 32]), (25, [4, 8, 32]), (26, [4, 8, 32]), (27, [4, 8, 32])]⟩
+theorem layout : planOK 3 p = true := by decide +kernel
+theorem count : 2^p.free.length = 2 := by decide +kernel
+def t0 : Nat := 0x2006062060020260600202602006062006202006026060020260600206202006
+theorem first0 : branchOK c p 0 t0 = true := by decide +kernel
+theorem gap0 : breach c t0 0x200e0e2060020260600202e020060e200620200e02e0e0020260e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t1 : Nat := 0x2006062024460260600202606442062042642006026060024624600206202006
+theorem first1 : branchOK c p 1 t1 = true := by decide +kernel
+theorem gap1 : breach c t1 0x200e0e2024460260600202e064420e204264200e02e0e0024624e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+
+theorem no : Reject 0x1401411032234150544101107223011063325401011014012332100101101000 22 := by
+  apply L81.close piv (by decide +kernel)
+  apply exhaust (c := c) p layout
+  intro i hi P h he
+  rw [count] at hi
+  by_cases h0 : i < 1
+  · have eq : i = 0 := by omega
+    subst i
+    exact face_bad h (he _ first0) _ _ gap0
+  have eq : i = 1 := by omega
+  subst i
+  exact face_bad h (he _ first1) _ _ gap1
+end C907N22
+
+namespace C908N22
+def piv : List (J × J) := [(3, 2), (5, 4), (8, 8), (16, 16), (33, 7)]
+def c : Cell := ⟨0,0x1401411050014150526121125221211261525221211212210114100101101000,22,piv.map Prod.fst⟩
+def p : Plan := ⟨[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 15, 16, 33, 48, 53, 54, 56, 61], [17, 18, 20, 24, 32],
+  [(1, [1, 2, 4]), (0, [1, 2, 8]), (3, [1, 4, 8]), (2, [2, 4, 8]), (3, [2, 4, 8]), (5, [3, 5, 48]), (0, [3, 8, 48]), (5, [3, 8, 48]), (0, [1, 2, 16]), (16, [3, 17, 32]), (0, [1, 4, 16]), (0, [2, 4, 16]), (1, [2, 4, 16]), (16, [5, 17, 32]), (19, [5, 17, 32]), (0, [1, 8, 16]), (0, [2, 8, 16]), (1, [2, 8, 16]), (0, [4, 8, 16]), (1, [4, 8, 16]), (2, [4, 8, 16]), (3, [4, 8, 16]), (16, [8, 17, 32]), (19, [8, 17, 32]), (21, [8, 17, 32]), (22, [8, 17, 32]), (0, [1, 2, 32]), (0, [1, 4, 32]), (3, [1, 4, 32]), (1, [1, 8, 32]), (2, [1, 8, 32]), (4, [1, 8, 32]), (7, [1, 8, 32]), (0, [1, 16, 32]), (3, [1, 16, 32]), (5, [1, 16, 32]), (6, [1, 16, 32]), (8, [1, 16, 32]), (11, [1, 16, 32]), (13, [1, 16, 32]), (14, [1, 16, 32])]⟩
+theorem layout : planOK 3 p = true := by decide +kernel
+theorem count : 2^p.free.length = 32 := by decide +kernel
+def t0 : Nat := 0x2006062060020260244646242006062042646442026060020260600206202006
+theorem first0 : branchOK c p 0 t0 = true := by decide +kernel
+theorem gap0 : breach c t0 0x200e0e2060020260244e4e24200e0e204264644202e0e00202e0e0020e202006 (0,[1, 2, 4, 16]) = true := by decide +kernel
+def t1 : Nat := 0x6002026020060620240202242042422002242402422020420260600206202006
+theorem first1 : branchOK c p 1 t1 = true := by decide +kernel
+theorem gap1 : breach c t1 0xe00202e0200e0e202402022420424220022424024220204202e0e0020e202006 (0,[2, 4, 16, 32]) = true := by decide +kernel
+def t2 : Nat := 0x2006062060020260604602246406422006642042466024020260600206202006
+theorem first2 : branchOK c p 2 t2 = true := by decide +kernel
+theorem gap2 : breach c t2 0x200e0e2060020260604e0224640e42200e6420424ee0240202e0e0020e202006 (0,[2, 5, 17, 41]) = true := by decide +kernel
+def t3 : Nat := 0x6002026020060620600246246442062046246002062064420260600206202006
+theorem first3 : branchOK c p 3 t3 = true := by decide +kernel
+theorem gap3 : breach c t3 0xe00202e0200e0e2060024e2464420e204e2460020e20e44202e0e0020e202006 (0,[6, 8, 16, 34]) = true := by decide +kernel
+def t4 : Nat := 0x2006062060020260600246246442062006206442462460020260600206202006
+theorem first4 : branchOK c p 4 t4 = true := by decide +kernel
+theorem gap4 : breach c t4 0x200e0e206002026060024e2464420e200e2064424e24e00202e0e0020e202006 (0,[2, 13, 17, 33]) = true := by decide +kernel
+def t5 : Nat := 0x6002026020060620604602246406422046602402066420420260600206202006
+theorem first5 : branchOK c p 5 t5 = true := by decide +kernel
+theorem gap5 : breach c t5 0xe00202e0200e0e20604e0224640e42204e6024020ee4204202e0e0020e202006 (0,[4, 10, 18, 32]) = true := by decide +kernel
+def t6 : Nat := 0x2006062060020260240202242042422042202042022424020260600206202006
+theorem first6 : branchOK c p 6 t6 = true := by decide +kernel
+theorem gap6 : breach c t6 0x200e0e20600202602402022420424220422020420224240202e0e0020e202006 (0,[2, 4, 9, 17]) = true := by decide +kernel
+def t7 : Nat := 0x6002026020060620244646242006062002606002426464420260600206202006
+theorem first7 : branchOK c p 7 t7 = true := by decide +kernel
+theorem gap7 : breach c t7 0xe00202e0200e0e20244e4e24200e0e200260600242e4e44202e0e0020e202006 (0,[5, 10, 19, 35]) = true := by decide +kernel
+def t8 : Nat := 0x2006062060020260600202602006062006202006026060020260600206202006
+theorem first8 : branchOK c p 8 t8 = true := by decide +kernel
+theorem gap8 : breach c t8 0x200e0e2060020260600202e0200e0e200e20200e02e0e00202e0e0020e202006 (0,[1, 2, 4, 16]) = true := by decide +kernel
+def t9 : Nat := 0x6002026020060620604646602042422046606046422020420260600206202006
+theorem first9 : branchOK c p 9 t9 = true := by decide +kernel
+theorem gap9 : breach c t9 0xe00202e0200e0e20604e4ee0204242204e60604e4220204202e0e0020e202006 (0,[2, 4, 16, 32]) = true := by decide +kernel
+def t10 : Nat := 0x2006062060020260240246606406422042206406466024020260600206202006
+theorem first10 : branchOK c p 10 t10 = true := by decide +kernel
+theorem gap10 : breach c t10 0x200e0e206002026024024ee0640e42204220640e4ee0240202e0e0020e202006 (0,[4, 9, 17, 33]) = true := by decide +kernel
+def t11 : Nat := 0x6002026020060620244602606442062002602446062064420260600206202006
+theorem first11 : branchOK c p 11 t11 = true := by decide +kernel
+theorem gap11 : breach c t11 0xe00202e0200e0e20244e02e064420e200260244e0e20e44202e0e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t12 : Nat := 0x2006062060020260244602606442062042642006462460020260600206202006
+theorem first12 : branchOK c p 12 t12 = true := by decide +kernel
+theorem gap12 : breach c t12 0x200e0e2060020260244e02e064420e204264200e4e24e00202e0e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t13 : Nat := 0x6002026020060620240246606406422002246046066420420260600206202006
+theorem first13 : branchOK c p 13 t13 = true := by decide +kernel
+theorem gap13 : breach c t13 0xe00202e0200e0e2024024ee0640e42200224604e0ee4204202e0e0020e202006 (0,[2, 8, 16, 32]) = true := by decide +kernel
+def t14 : Nat := 0x2006062060020260604646602042422006646406022424020260600206202006
+theorem first14 : branchOK c p 14 t14 = true := by decide +kernel
+theorem gap14 : breach c t14 0x200e0e2060020260604e4ee0204242200e64640e0224240202e0e0020e202006 (0,[6, 8, 16, 34]) = true := by decide +kernel
+def t15 : Nat := 0x6002026020060620600202602006062046242446426464420260600206202006
+theorem first15 : branchOK c p 15 t15 = true := by decide +kernel
+theorem gap15 : breach c t15 0xe00202e0200e0e20600202e0200e0e204e24244e42e4e44202e0e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t16 : Nat := 0x6002026020060620200606202446462442646442026060020260600206202006
+theorem first16 : branchOK c p 16 t16 = true := by decide +kernel
+theorem gap16 : breach c t16 0xe00202e0200e0e20200e0e20244e4e244264644202e0e00202e0e0020e202006 (0,[1, 2, 4, 16]) = true := by decide +kernel
+def t17 : Nat := 0x2006062060020260204242202402022402242402422020420260600206202006
+theorem first17 : branchOK c p 17 t17 = true := by decide +kernel
+theorem gap17 : breach c t17 0x200e0e20600202602042422024020224022424024220204202e0e0020e202006 (0,[6, 8, 16, 34]) = true := by decide +kernel
+def t18 : Nat := 0x6002026020060620640642206046022406642042466024020260600206202006
+theorem first18 : branchOK c p 18 t18 = true := by decide +kernel
+theorem gap18 : breach c t18 0xe00202e0200e0e20640e4220604e02240e6420424ee0240202e0e0020e202006 (0,[4, 10, 16, 34]) = true := by decide +kernel
+def t19 : Nat := 0x2006062060020260644206206002462446246002062064420260600206202006
+theorem first19 : branchOK c p 19 t19 = true := by decide +kernel
+theorem gap19 : breach c t19 0x200e0e206002026064420e2060024e244e2460020e20e44202e0e0020e202006 (0,[4, 10, 16, 34]) = true := by decide +kernel
+def t20 : Nat := 0x6002026020060620644206206002462406206442462460020260600206202006
+theorem first20 : branchOK c p 20 t20 = true := by decide +kernel
+theorem gap20 : breach c t20 0xe00202e0200e0e2064420e2060024e240e2064424e24e00202e0e0020e202006 (0,[4, 9, 17, 33]) = true := by decide +kernel
+def t21 : Nat := 0x2006062060020260640642206046022446602402066420420260600206202006
+theorem first21 : branchOK c p 21 t21 = true := by decide +kernel
+theorem gap21 : breach c t21 0x200e0e2060020260640e4220604e02244e6024020ee4204202e0e0020e202006 (0,[2, 9, 21, 33]) = true := by decide +kernel
+def t22 : Nat := 0x6002026020060620204242202402022442202042022424020260600206202006
+theorem first22 : branchOK c p 22 t22 = true := by decide +kernel
+theorem gap22 : breach c t22 0xe00202e0200e0e202042422024020224422020420224240202e0e0020e202006 (0,[2, 4, 9, 17]) = true := by decide +kernel
+def t23 : Nat := 0x2006062060020260200606202446462402606002426464420260600206202006
+theorem first23 : branchOK c p 23 t23 = true := by decide +kernel
+theorem gap23 : breach c t23 0x200e0e2060020260200e0e20244e4e240260600242e4e44202e0e0020e202006 (0,[2, 4, 24, 40]) = true := by decide +kernel
+def t24 : Nat := 0x6002026020060620644242642446462406202006026060020260600206202006
+theorem first24 : branchOK c p 24 t24 = true := by decide +kernel
+theorem gap24 : breach c t24 0xe00202e0200e0e20644242e4244e4e240e20200e02e0e00202e0e0020e202006 (0,[1, 2, 4, 16]) = true := by decide +kernel
+def t25 : Nat := 0x2006062060020260640606642402022446606046422020420260600206202006
+theorem first25 : branchOK c p 25 t25 = true := by decide +kernel
+theorem gap25 : breach c t25 0x200e0e2060020260640e0ee4240202244e60604e4220204202e0e0020e202006 (0,[6, 8, 16, 34]) = true := by decide +kernel
+def t26 : Nat := 0x6002026020060620204206646046022442206406466024020260600206202006
+theorem first26 : branchOK c p 26 t26 = true := by decide +kernel
+theorem gap26 : breach c t26 0xe00202e0200e0e2020420ee4604e02244220640e4ee0240202e0e0020e202006 (0,[2, 5, 8, 33]) = true := by decide +kernel
+def t27 : Nat := 0x2006062060020260200642646002462402602446062064420260600206202006
+theorem first27 : branchOK c p 27 t27 = true := by decide +kernel
+theorem gap27 : breach c t27 0x200e0e2060020260200e42e460024e240260244e0e20e44202e0e0020e202006 (0,[2, 8, 20, 36]) = true := by decide +kernel
+def t28 : Nat := 0x6002026020060620200642646002462442642006462460020260600206202006
+theorem first28 : branchOK c p 28 t28 = true := by decide +kernel
+theorem gap28 : breach c t28 0xe00202e0200e0e20200e42e460024e244264200e4e24e00202e0e0020e202006 (0,[6, 8, 16, 34]) = true := by decide +kernel
+def t29 : Nat := 0x2006062060020260204206646046022402246046066420420260600206202006
+theorem first29 : branchOK c p 29 t29 = true := by decide +kernel
+theorem gap29 : breach c t29 0x200e0e206002026020420ee4604e02240224604e0ee4204202e0e0020e202006 (0,[2, 5, 8, 33]) = true := by decide +kernel
+def t30 : Nat := 0x6002026020060620640606642402022406646406022424020260600206202006
+theorem first30 : branchOK c p 30 t30 = true := by decide +kernel
+theorem gap30 : breach c t30 0xe00202e0200e0e20640e0ee4240202240e64640e0224240202e0e0020e202006 (0,[6, 8, 16, 34]) = true := by decide +kernel
+def t31 : Nat := 0x2006062060020260644242642446462446242446426464420260600206202006
+theorem first31 : branchOK c p 31 t31 = true := by decide +kernel
+theorem gap31 : breach c t31 0x200e0e2060020260644242e4244e4e244e24244e42e4e44202e0e0020e202006 (0,[6, 8, 16, 34]) = true := by decide +kernel
+
+theorem no : Reject 0x1401411050014150526121125221211261525221211212210114100101101000 22 := by
+  apply L81.close piv (by decide +kernel)
+  apply exhaust (c := c) p layout
+  intro i hi P h he
+  rw [count] at hi
+  by_cases h0 : i < 1
+  · have eq : i = 0 := by omega
+    subst i
+    exact face_bad h (he _ first0) _ _ gap0
+  by_cases h1 : i < 2
+  · have eq : i = 1 := by omega
+    subst i
+    exact face_bad h (he _ first1) _ _ gap1
+  by_cases h2 : i < 3
+  · have eq : i = 2 := by omega
+    subst i
+    exact face_bad h (he _ first2) _ _ gap2
+  by_cases h3 : i < 4
+  · have eq : i = 3 := by omega
+    subst i
+    exact face_bad h (he _ first3) _ _ gap3
+  by_cases h4 : i < 5
+  · have eq : i = 4 := by omega
+    subst i
+    exact face_bad h (he _ first4) _ _ gap4
+  by_cases h5 : i < 6
+  · have eq : i = 5 := by omega
+    subst i
+    exact face_bad h (he _ first5) _ _ gap5
+  by_cases h6 : i < 7
+  · have eq : i = 6 := by omega
+    subst i
+    exact face_bad h (he _ first6) _ _ gap6
+  by_cases h7 : i < 8
+  · have eq : i = 7 := by omega
+    subst i
+    exact face_bad h (he _ first7) _ _ gap7
+  by_cases h8 : i < 9
+  · have eq : i = 8 := by omega
+    subst i
+    exact face_bad h (he _ first8) _ _ gap8
+  by_cases h9 : i < 10
+  · have eq : i = 9 := by omega
+    subst i
+    exact face_bad h (he _ first9) _ _ gap9
+  by_cases h10 : i < 11
+  · have eq : i = 10 := by omega
+    subst i
+    exact face_bad h (he _ first10) _ _ gap10
+  by_cases h11 : i < 12
+  · have eq : i = 11 := by omega
+    subst i
+    exact face_bad h (he _ first11) _ _ gap11
+  by_cases h12 : i < 13
+  · have eq : i = 12 := by omega
+    subst i
+    exact face_bad h (he _ first12) _ _ gap12
+  by_cases h13 : i < 14
+  · have eq : i = 13 := by omega
+    subst i
+    exact face_bad h (he _ first13) _ _ gap13
+  by_cases h14 : i < 15
+  · have eq : i = 14 := by omega
+    subst i
+    exact face_bad h (he _ first14) _ _ gap14
+  by_cases h15 : i < 16
+  · have eq : i = 15 := by omega
+    subst i
+    exact face_bad h (he _ first15) _ _ gap15
+  by_cases h16 : i < 17
+  · have eq : i = 16 := by omega
+    subst i
+    exact face_bad h (he _ first16) _ _ gap16
+  by_cases h17 : i < 18
+  · have eq : i = 17 := by omega
+    subst i
+    exact face_bad h (he _ first17) _ _ gap17
+  by_cases h18 : i < 19
+  · have eq : i = 18 := by omega
+    subst i
+    exact face_bad h (he _ first18) _ _ gap18
+  by_cases h19 : i < 20
+  · have eq : i = 19 := by omega
+    subst i
+    exact face_bad h (he _ first19) _ _ gap19
+  by_cases h20 : i < 21
+  · have eq : i = 20 := by omega
+    subst i
+    exact face_bad h (he _ first20) _ _ gap20
+  by_cases h21 : i < 22
+  · have eq : i = 21 := by omega
+    subst i
+    exact face_bad h (he _ first21) _ _ gap21
+  by_cases h22 : i < 23
+  · have eq : i = 22 := by omega
+    subst i
+    exact face_bad h (he _ first22) _ _ gap22
+  by_cases h23 : i < 24
+  · have eq : i = 23 := by omega
+    subst i
+    exact face_bad h (he _ first23) _ _ gap23
+  by_cases h24 : i < 25
+  · have eq : i = 24 := by omega
+    subst i
+    exact face_bad h (he _ first24) _ _ gap24
+  by_cases h25 : i < 26
+  · have eq : i = 25 := by omega
+    subst i
+    exact face_bad h (he _ first25) _ _ gap25
+  by_cases h26 : i < 27
+  · have eq : i = 26 := by omega
+    subst i
+    exact face_bad h (he _ first26) _ _ gap26
+  by_cases h27 : i < 28
+  · have eq : i = 27 := by omega
+    subst i
+    exact face_bad h (he _ first27) _ _ gap27
+  by_cases h28 : i < 29
+  · have eq : i = 28 := by omega
+    subst i
+    exact face_bad h (he _ first28) _ _ gap28
+  by_cases h29 : i < 30
+  · have eq : i = 29 := by omega
+    subst i
+    exact face_bad h (he _ first29) _ _ gap29
+  by_cases h30 : i < 31
+  · have eq : i = 30 := by omega
+    subst i
+    exact face_bad h (he _ first30) _ _ gap30
+  have eq : i = 31 := by omega
+  subst i
+  exact face_bad h (he _ first31) _ _ gap31
+end C908N22
+
+namespace C909N22
+def piv : List (J × J) := [(3, 2), (5, 4), (8, 8), (16, 16), (33, 7)]
+def c : Cell := ⟨0,0x1621211230032152544101107223011043305221211212212332100101101000,22,piv.map Prod.fst⟩
+def p : Plan := ⟨[0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 16, 28, 32, 33, 35, 40, 43, 53, 54], [12, 17, 20, 36],
+  [(1, [1, 2, 4]), (0, [1, 2, 8]), (1, [1, 2, 32]), (0, [1, 8, 32]), (3, [1, 8, 32]), (33, [3, 20, 37]), (33, [3, 20, 41]), (0, [1, 4, 8]), (0, [2, 4, 8]), (1, [2, 4, 8]), (1, [1, 2, 16]), (0, [1, 12, 16]), (3, [1, 12, 16]), (5, [1, 20, 36]), (6, [1, 20, 36]), (0, [1, 4, 16]), (0, [2, 4, 16]), (1, [2, 4, 16]), (4, [4, 8, 16]), (5, [4, 8, 16]), (6, [4, 8, 16]), (7, [4, 8, 16]), (0, [8, 20, 32]), (1, [8, 20, 32]), (2, [8, 20, 32]), (3, [8, 20, 32]), (0, [1, 4, 32]), (0, [2, 4, 32]), (1, [2, 4, 32]), (0, [4, 8, 32]), (1, [4, 8, 32]), (2, [4, 8, 32]), (3, [4, 8, 32]), (4, [4, 16, 32]), (5, [4, 16, 32]), (6, [4, 16, 32]), (7, [4, 16, 32]), (12, [4, 16, 32]), (13, [4, 16, 32]), (14, [4, 16, 32]), (15, [4, 16, 32])]⟩
+theorem layout : planOK 3 p = true := by decide +kernel
+theorem count : 2^p.free.length = 16 := by decide +kernel
+def t0 : Nat := 0x2006426460024624244602606442062006202006026060020260600206202006
+theorem first0 : branchOK c p 0 t0 = true := by decide +kernel
+theorem gap0 : breach c t0 0x200e42e460024e24244e02e064420e200620200e02e0e0020260e0020e202006 (0,[1, 2, 4, 16]) = true := by decide +kernel
+def t1 : Nat := 0x2006062060024624600202606442062006206442026060024624600206202006
+theorem first1 : branchOK c p 1 t1 = true := by decide +kernel
+theorem gap1 : breach c t1 0x200e0e2060024e24600202e064420e200620644202e0e0024624e0020e202006 (0,[1, 2, 4, 16]) = true := by decide +kernel
+def t2 : Nat := 0x6002026020060620244602606442062002602446062064420260600206202006
+theorem first2 : branchOK c p 2 t2 = true := by decide +kernel
+theorem gap2 : breach c t2 0xe00202e020060e20244e02e064420e200260244e0e20e4420260e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t3 : Nat := 0x6002462420060620600202606442062002606002062064424624600206202006
+theorem first3 : branchOK c p 3 t3 = true := by decide +kernel
+theorem gap3 : breach c t3 0xe0024e2420060e20600202e064420e20026060020e20e4424624e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t4 : Nat := 0x6442426460020260244602606442062006206442462460020260600206202006
+theorem first4 : branchOK c p 4 t4 = true := by decide +kernel
+theorem gap4 : breach c t4 0xe44242e460020260244e02e064420e20062064424e24e0020260e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t5 : Nat := 0x6442062060020260600202606442062006202006462460024624600206202006
+theorem first5 : branchOK c p 5 t5 = true := by decide +kernel
+theorem gap5 : breach c t5 0xe4420e2060020260600202e064420e200620200e4e24e0024624e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t6 : Nat := 0x2446026020064264244602606442062002606002426464420260600206202006
+theorem first6 : branchOK c p 6 t6 = true := by decide +kernel
+theorem gap6 : breach c t6 0x244e02e020064264244e02e064420e200260600242e4e4420260e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t7 : Nat := 0x2446462420064264600202606442062002602446426464424624600206202006
+theorem first7 : branchOK c p 7 t7 = true := by decide +kernel
+theorem gap7 : breach c t7 0x244e4e2420064264600202e064420e200260244e42e4e4424624e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t8 : Nat := 0x2006062060020260600202602006062006202006026060020260600206202006
+theorem first8 : branchOK c p 8 t8 = true := by decide +kernel
+theorem gap8 : breach c t8 0x200e0e2060020260600202e020060e200620200e02e0e0020260e0020e202006 (0,[1, 2, 4, 16]) = true := by decide +kernel
+def t9 : Nat := 0x2006426460020260244602602006062006206442026060024624600206202006
+theorem first9 : branchOK c p 9 t9 = true := by decide +kernel
+theorem gap9 : breach c t9 0x200e42e460020260244e02e020060e200620644202e0e0024624e0020e202006 (0,[1, 2, 4, 16]) = true := by decide +kernel
+def t10 : Nat := 0x6002462420064264600202602006062002602446062064420260600206202006
+theorem first10 : branchOK c p 10 t10 = true := by decide +kernel
+theorem gap10 : breach c t10 0xe0024e2420064264600202e020060e200260244e0e20e4420260e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t11 : Nat := 0x6002026020064264244602602006062002606002062064424624600206202006
+theorem first11 : branchOK c p 11 t11 = true := by decide +kernel
+theorem gap11 : breach c t11 0xe00202e020064264244e02e020060e20026060020e20e4424624e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t12 : Nat := 0x6442062060024624600202602006062006206442462460020260600206202006
+theorem first12 : branchOK c p 12 t12 = true := by decide +kernel
+theorem gap12 : breach c t12 0xe4420e2060024e24600202e020060e20062064424e24e0020260e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t13 : Nat := 0x6442426460024624244602602006062006202006462460024624600206202006
+theorem first13 : branchOK c p 13 t13 = true := by decide +kernel
+theorem gap13 : breach c t13 0xe44242e460024e24244e02e020060e200620200e4e24e0024624e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t14 : Nat := 0x2446462420060620600202602006062002606002426464420260600206202006
+theorem first14 : branchOK c p 14 t14 = true := by decide +kernel
+theorem gap14 : breach c t14 0x244e4e2420060e20600202e020060e200260600242e4e4420260e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+def t15 : Nat := 0x2446026020060620244602602006062002602446426464424624600206202006
+theorem first15 : branchOK c p 15 t15 = true := by decide +kernel
+theorem gap15 : breach c t15 0x244e02e020060e20244e02e020060e200260244e42e4e4424624e0020e202006 (0,[1, 2, 8, 32]) = true := by decide +kernel
+
+theorem no : Reject 0x1621211230032152544101107223011043305221211212212332100101101000 22 := by
+  apply L81.close piv (by decide +kernel)
+  apply exhaust (c := c) p layout
+  intro i hi P h he
+  rw [count] at hi
+  by_cases h0 : i < 1
+  · have eq : i = 0 := by omega
+    subst i
+    exact face_bad h (he _ first0) _ _ gap0
+  by_cases h1 : i < 2
+  · have eq : i = 1 := by omega
+    subst i
+    exact face_bad h (he _ first1) _ _ gap1
+  by_cases h2 : i < 3
+  · have eq : i = 2 := by omega
+    subst i
+    exact face_bad h (he _ first2) _ _ gap2
+  by_cases h3 : i < 4
+  · have eq : i = 3 := by omega
+    subst i
+    exact face_bad h (he _ first3) _ _ gap3
+  by_cases h4 : i < 5
+  · have eq : i = 4 := by omega
+    subst i
+    exact face_bad h (he _ first4) _ _ gap4
+  by_cases h5 : i < 6
+  · have eq : i = 5 := by omega
+    subst i
+    exact face_bad h (he _ first5) _ _ gap5
+  by_cases h6 : i < 7
+  · have eq : i = 6 := by omega
+    subst i
+    exact face_bad h (he _ first6) _ _ gap6
+  by_cases h7 : i < 8
+  · have eq : i = 7 := by omega
+    subst i
+    exact face_bad h (he _ first7) _ _ gap7
+  by_cases h8 : i < 9
+  · have eq : i = 8 := by omega
+    subst i
+    exact face_bad h (he _ first8) _ _ gap8
+  by_cases h9 : i < 10
+  · have eq : i = 9 := by omega
+    subst i
+    exact face_bad h (he _ first9) _ _ gap9
+  by_cases h10 : i < 11
+  · have eq : i = 10 := by omega
+    subst i
+    exact face_bad h (he _ first10) _ _ gap10
+  by_cases h11 : i < 12
+  · have eq : i = 11 := by omega
+    subst i
+    exact face_bad h (he _ first11) _ _ gap11
+  by_cases h12 : i < 13
+  · have eq : i = 12 := by omega
+    subst i
+    exact face_bad h (he _ first12) _ _ gap12
+  by_cases h13 : i < 14
+  · have eq : i = 13 := by omega
+    subst i
+    exact face_bad h (he _ first13) _ _ gap13
+  by_cases h14 : i < 15
+  · have eq : i = 14 := by omega
+    subst i
+    exact face_bad h (he _ first14) _ _ gap14
+  have eq : i = 15 := by omega
+  subst i
+  exact face_bad h (he _ first15) _ _ gap15
+end C909N22
+#print axioms C909N22.no
+end Binary73.Delta112.L113B155

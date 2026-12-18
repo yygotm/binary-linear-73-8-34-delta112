@@ -1,0 +1,25 @@
+import Delta112.L53Table
+
+namespace Binary73.Delta112.L53
+open L14 L51
+set_option maxRecDepth 8192
+set_option maxHeartbeats 6000000
+
+def xs2 : List J := [6, 10, 18, 34, 5, 9, 17, 33]
+theorem layout2 : layout rows (xs2 ++ seeds 2) = true := by decide +kernel
+theorem n2 : 2^xs2.length = 256 := by decide +kernel
+def move2x0 : Move 2 := makeMove 2 0xffef7cdf6d74efae78cf2c70beeb6c9e6964aeaa688e28607de75c5d65546da6584d24503ce34c1c61442ca2480c2040 0xffef7cdf6d74efae78cf2c70beeb6c9e6964aeaa688e28607de75c5d65546da6584d24503ce34c1c61442ca2480c2040 (by decide +kernel)
+def move2x1 : Move 2 := makeMove 2 0xffef7cbeeb6c7de75c3ce34cefae78aeaa686da6582ca248df6d749e69645d65541c6144cf2c708e28604d24500c2040 0xffef7cbeeb6c7de75c3ce34cefae78aeaa686da6582ca248df6d749e69645d65541c6144cf2c708e28604d24500c2040 (by decide +kernel)
+def move2x2 : Move 2 := makeMove 2 0xffef7cefae78beeb6caeaa68df6d74cf2c709e69648e28607de75c6da6583ce34c2ca2485d65544d24501c61440c2040 0xffef7cefae78beeb6caeaa68df6d74cf2c709e69648e28607de75c6da6583ce34c2ca2485d65544d24501c61440c2040 (by decide +kernel)
+def move2x3 : Move 2 := makeMove 2 0xffef7c7de75cefae786da658df6d745d6554cf2c704d2450beeb6c3ce34caeaa682ca2489e69641c61448e28600c2040 0xffef7cdf6d74beeb6c9e69647de75c5d65543ce34c1c6144efae78cf2c70aeaa688e28606da6584d24502ca2480c2040 (by decide +kernel)
+def move2x4 : Move 2 := makeMove 2 0xffef7cefae78df6d74cf2c707de75c6da6585d65544d2450beeb6caeaa689e69648e28603ce34c2ca2481c61440c2040 0xffef7cefae78df6d74cf2c707de75c6da6585d65544d2450beeb6caeaa689e69648e28603ce34c2ca2481c61440c2040 (by decide +kernel)
+def move2x5 : Move 2 := makeMove 2 0xffdfbcef9eb8df5db4cf1cb0bedbacae9aa89e59a48e18a07dd79c6d96985d55944d14903cd38c2c92881c51840c1080 0xffdfbcef9eb8df5db4cf1cb0bedbacae9aa89e59a48e18a07dd79c6d96985d55944d14903cd38c2c92881c51840c1080 (by decide +kernel)
+def move2x6 : Move 2 := makeMove 2 0xffef7c7de75cdf6d745d6554beeb6c3ce34c9e69641c6144efae786da658cf2c704d2450aeaa682ca2488e28600c2040 0xffef7c7de75cdf6d745d6554beeb6c3ce34c9e69641c6144efae786da658cf2c704d2450aeaa682ca2488e28600c2040 (by decide +kernel)
+def move2x7 : Move 2 := makeMove 2 0xfbff7c79f75cdb7d74597554bafb6c38f34c9a7964187144ebbe7869b658cb3c70493450aaba6828b2488a3860083040 0xfbff7c79f75cdb7d74597554bafb6c38f34c9a7964187144ebbe7869b658cb3c70493450aaba6828b2488a3860083040 (by decide +kernel)
+def move2x8 : Move 2 := makeMove 2 0xf7effcb6ebec75e7dc34e3cce7aef8a6aae865a6d824a2c8d76df49669e45565d41461c4c72cf08628e04524d00420c0 0xf7effcb6ebec75e7dc34e3cce7aef8a6aae865a6d824a2c8d76df49669e45565d41461c4c72cf08628e04524d00420c0 (by decide +kernel)
+def move2x9 : Move 2 := makeMove 2 0xffdfbc7dd79cef9eb86d9698df5db45d5594cf1cb04d1490bedbac3cd38cae9aa82c92889e59a41c51848e18a00c1080 0xffdfbcdf5db4bedbac9e59a47dd79c5d55943cd38c1c5184ef9eb8cf1cb0ae9aa88e18a06d96984d14902c92880c1080 (by decide +kernel)
+def move2x10 : Move 2 := makeMove 2 0xfbdffc79d7dceb9ef86996d8db5df45955d4cb1cf04914d0badbec38d3ccaa9ae82892c89a59e41851c48a18e00810c0 0xf7ffbcd77db4b6fbac9679a475f79c55759434f38c147184e7beb8c73cb0a6baa88638a065b69845349024b288043080 (by decide +kernel)
+def move2x11 : Move 2 := makeMove 2 0xfbdffceb9ef8db5df4cb1cf0badbecaa9ae89a59e48a18e079d7dc6996d85955d44914d038d3cc2892c81851c40810c0 0xf7ffbce7beb8d77db4c73cb0b6fbaca6baa89679a48638a075f79c65b69855759445349034f38c24b288147184043080 (by decide +kernel)
+def move2x12 : Move 2 := makeMove 2 0xf7effc75e7dce7aef865a6d8d76df45565d4c72cf04524d0b6ebec34e3cca6aae824a2c89669e41461c48628e00420c0 0xf7effcd76df4b6ebec9669e475e7dc5565d434e3cc1461c4e7aef8c72cf0a6aae88628e065a6d84524d024a2c80420c0 (by decide +kernel)
+
+end Binary73.Delta112.L53

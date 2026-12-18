@@ -1,0 +1,22 @@
+import Delta112.L37R6Data
+
+namespace Binary73.Delta112.L37R6
+open L14 L22 L23 L27 L28 L35
+set_option maxRecDepth 8192
+set_option maxHeartbeats 5000000
+
+theorem part7at0 (j : Nat) (hl : 0 ≤ j) (hr : j < 0 + 8) :
+    Dead config plan7 base7 j :=
+  Or.inl (chunk_ok (packed := 0x62ae6a2eae62a6e200000000e22e2ee244440000cccc00002ee2e22e00000000e2a66a2e2e6aa6e200000000e22e2ee2c44c00004cc400002ee2e22e00000000e22e6a2e2ee2a6e200000000e22e2ee2c4c400004c4c00002ee2e22e0000000062266a2eaeeaa6e200000000e22e2ee244cc0000cc4400002ee2e22e0000000062266a2eaeeaa6e200000000e22e2ee2cc44000044cc00002ee2e22e00000000e22e6a2e2ee2a6e200000000e22e2ee24c4c0000c4c400002ee2e22e00000000e2a66a2e2e6aa6e200000000e22e2ee24cc40000c44c00002ee2e22e0000000062ae6a2eae62a6e200000000e22e2ee2cccc0000444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem part7at8 (j : Nat) (hl : 8 ≤ j) (hr : j < 8 + 8) :
+    Dead config plan7 base7 j :=
+  Or.inl (chunk_ok (packed := 0x6226e22eaeea2ee200000000e22e2ee244440000cccc00002ee2e22e00000000e22ee22e2ee22ee200000000e22e2ee2c44c00004cc400002ee2e22e00000000e2a6e22e2e6a2ee200000000e22e2ee2c4c400004c4c00002ee2e22e0000000062aee22eae622ee200000000e22e2ee244cc0000cc4400002ee2e22e0000000062aee22eae622ee200000000e22e2ee2cc44000044cc00002ee2e22e00000000e2a6e22e2e6a2ee200000000e22e2ee24c4c0000c4c400002ee2e22e00000000e22ee22e2ee22ee200000000e22e2ee24cc40000c44c00002ee2e22e000000006226e22eaeea2ee200000000e22e2ee2cccc0000444400002ee2e22e) (by decide +kernel) j hl hr)
+
+theorem seg7at0 (j : Nat) (hl : 0 ≤ j) (hr : j < 16) :
+    Dead config plan7 base7 j := by
+  by_cases b0 : j < 8
+  · exact part7at0 j (by omega) b0
+  exact part7at8 j (by omega) hr
+
+end Binary73.Delta112.L37R6

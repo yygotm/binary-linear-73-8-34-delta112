@@ -1,0 +1,58 @@
+import Delta112.L32R3Data
+
+namespace Binary73.Delta112.L32R3
+open L14 L22 L23 L27 L28
+set_option maxRecDepth 8192
+set_option maxHeartbeats 5000000
+
+theorem part7at896 (j : Nat) (hl : 896 ≤ j) (hr : j < 896 + 8) :
+    Excluded config plan7 base7 j :=
+  chunk_ok (packed := 0x66a2c8408440e6ee8440e6eeeea240400000e22e62e24400eae2cc000000e22e66a240408c40eeee0440eeeeeea240408800e22ee2e2c4006ae2c4000000e22e66a2c8408c40eeee8c40eeeeeea240400000e22ee2e2c4006ae24c000000e22e66a240408440e6ee0c40e6eeeea240408800e22e62e24400eae244000000e22eeea2c8408440e6ee0c40e6eeeea240408800e22e62e2440062e2cc000000e22eeea240408c40eeee8c40eeeeeea240400000e22ee2e2c400e2e2c4000000e22eeea2c8408c40eeee0440eeeeeea240408800e22ee2e2c400e2e24c000000e22eeea240408440e6ee8440e6eeeea240400000e22e62e2440062e244000000e22e) (by decide +kernel) j hl hr
+
+theorem part7at904 (j : Nat) (hl : 904 ≤ j) (hr : j < 904 + 8) :
+    Excluded config plan7 base7 j :=
+  chunk_ok (packed := 0x66a240400c40e6ee8440e6eeeea240408800e22e62e2cc00eae2cc000000e22e66a2c8400440eeee0440eeeeeea240400000e22ee2e24c006ae2c4000000e22e66a240400440eeee8c40eeeeeea240408800e22ee2e24c006ae24c000000e22e66a2c8400c40e6ee0c40e6eeeea240400000e22e62e2cc00eae244000000e22eeea240400c40e6ee0c40e6eeeea240400000e22e62e2cc0062e2cc000000e22eeea2c8400440eeee8c40eeeeeea240408800e22ee2e24c00e2e2c4000000e22eeea240400440eeee0440eeeeeea240400000e22ee2e24c00e2e24c000000e22eeea2c8400c40e6ee8440e6eeeea240408800e22e62e2cc0062e244000000e22e) (by decide +kernel) j hl hr
+
+theorem part7at912 (j : Nat) (hl : 912 ≤ j) (hr : j < 912 + 8) :
+    Excluded config plan7 base7 j :=
+  chunk_ok (packed := 0xeea2c8400c40e6ee8440e6eeeea240408800e22eeae24400eae2cc000000e22eeea240400440eeee0440eeeeeea240400000e22e6ae2c4006ae2c4000000e22eeea2c8400440eeee8c40eeeeeea240408800e22e6ae2c4006ae24c000000e22eeea240400c40e6ee0c40e6eeeea240400000e22eeae24400eae244000000e22e66a2c8400c40e6ee0c40e6eeeea240400000e22eeae2440062e2cc000000e22e66a240400440eeee8c40eeeeeea240408800e22e6ae2c400e2e2c4000000e22e66a2c8400440eeee0440eeeeeea240400000e22e6ae2c400e2e24c000000e22e66a240400c40e6ee8440e6eeeea240408800e22eeae2440062e244000000e22e) (by decide +kernel) j hl hr
+
+theorem part7at920 (j : Nat) (hl : 920 ≤ j) (hr : j < 920 + 8) :
+    Excluded config plan7 base7 j :=
+  chunk_ok (packed := 0xeea240408440e6ee8440e6eeeea240400000e22eeae2cc00eae2cc000000e22eeea2c8408c40eeee0440eeeeeea240408800e22e6ae24c006ae2c4000000e22eeea240408c40eeee8c40eeeeeea240400000e22e6ae24c006ae24c000000e22eeea2c8408440e6ee0c40e6eeeea240408800e22eeae2cc00eae244000000e22e66a240408440e6ee0c40e6eeeea240408800e22eeae2cc0062e2cc000000e22e66a2c8408c40eeee8c40eeeeeea240400000e22e6ae24c00e2e2c4000000e22e66a240408c40eeee0440eeeeeea240408800e22e6ae24c00e2e24c000000e22e66a2c8408440e6ee8440e6eeeea240400000e22eeae2cc0062e244000000e22e) (by decide +kernel) j hl hr
+
+theorem part7at928 (j : Nat) (hl : 928 ≤ j) (hr : j < 928 + 8) :
+    Excluded config plan7 base7 j :=
+  chunk_ok (packed := 0xe6a2c8c00cc0eeee0cc0eeee6ea240c00000e22e62e24400eae2cc000000e22ee6a240c004c0e6ee8cc0e6ee6ea240c08800e22ee2e2c4006ae2c4000000e22ee6a2c8c004c0e6ee04c0e6ee6ea240c00000e22ee2e2c4006ae24c000000e22ee6a240c00cc0eeee84c0eeee6ea240c08800e22e62e24400eae244000000e22e6ea2c8c00cc0eeee84c0eeee6ea240c08800e22e62e2440062e2cc000000e22e6ea240c004c0e6ee04c0e6ee6ea240c00000e22ee2e2c400e2e2c4000000e22e6ea2c8c004c0e6ee8cc0e6ee6ea240c08800e22ee2e2c400e2e24c000000e22e6ea240c00cc0eeee0cc0eeee6ea240c00000e22e62e2440062e244000000e22e) (by decide +kernel) j hl hr
+
+theorem part7at936 (j : Nat) (hl : 936 ≤ j) (hr : j < 936 + 8) :
+    Excluded config plan7 base7 j :=
+  chunk_ok (packed := 0xe6a240c084c0eeee0cc0eeee6ea240c08800e22e62e2cc00eae2cc000000e22ee6a2c8c08cc0e6ee8cc0e6ee6ea240c00000e22ee2e24c006ae2c4000000e22ee6a240c08cc0e6ee04c0e6ee6ea240c08800e22ee2e24c006ae24c000000e22ee6a2c8c084c0eeee84c0eeee6ea240c00000e22e62e2cc00eae244000000e22e6ea240c084c0eeee84c0eeee6ea240c00000e22e62e2cc0062e2cc000000e22e6ea2c8c08cc0e6ee04c0e6ee6ea240c08800e22ee2e24c00e2e2c4000000e22e6ea240c08cc0e6ee8cc0e6ee6ea240c00000e22ee2e24c00e2e24c000000e22e6ea2c8c084c0eeee0cc0eeee6ea240c08800e22e62e2cc0062e244000000e22e) (by decide +kernel) j hl hr
+
+theorem part7at944 (j : Nat) (hl : 944 ≤ j) (hr : j < 944 + 8) :
+    Excluded config plan7 base7 j :=
+  chunk_ok (packed := 0x6ea2c8c084c0eeee0cc0eeee6ea240c08800e22eeae24400eae2cc000000e22e6ea240c08cc0e6ee8cc0e6ee6ea240c00000e22e6ae2c4006ae2c4000000e22e6ea2c8c08cc0e6ee04c0e6ee6ea240c08800e22e6ae2c4006ae24c000000e22e6ea240c084c0eeee84c0eeee6ea240c00000e22eeae24400eae244000000e22ee6a2c8c084c0eeee84c0eeee6ea240c00000e22eeae2440062e2cc000000e22ee6a240c08cc0e6ee04c0e6ee6ea240c08800e22e6ae2c400e2e2c4000000e22ee6a2c8c08cc0e6ee8cc0e6ee6ea240c00000e22e6ae2c400e2e24c000000e22ee6a240c084c0eeee0cc0eeee6ea240c08800e22eeae2440062e244000000e22e) (by decide +kernel) j hl hr
+
+theorem part7at952 (j : Nat) (hl : 952 ≤ j) (hr : j < 952 + 8) :
+    Excluded config plan7 base7 j :=
+  chunk_ok (packed := 0x6ea240c00cc0eeee0cc0eeee6ea240c00000e22eeae2cc00eae2cc000000e22e6ea2c8c004c0e6ee8cc0e6ee6ea240c08800e22e6ae24c006ae2c4000000e22e6ea240c004c0e6ee04c0e6ee6ea240c00000e22e6ae24c006ae24c000000e22e6ea2c8c00cc0eeee84c0eeee6ea240c08800e22eeae2cc00eae244000000e22ee6a240c00cc0eeee84c0eeee6ea240c08800e22eeae2cc0062e2cc000000e22ee6a2c8c004c0e6ee04c0e6ee6ea240c00000e22e6ae24c00e2e2c4000000e22ee6a240c004c0e6ee8cc0e6ee6ea240c08800e22e6ae24c00e2e24c000000e22ee6a2c8c00cc0eeee0cc0eeee6ea240c00000e22eeae2cc0062e244000000e22e) (by decide +kernel) j hl hr
+
+theorem seg7at896 (j : Nat) (hl : 896 ≤ j) (hr : j < 960) :
+    Excluded config plan7 base7 j := by
+  by_cases b896 : j < 904
+  · exact part7at896 j (by omega) b896
+  by_cases b904 : j < 912
+  · exact part7at904 j (by omega) b904
+  by_cases b912 : j < 920
+  · exact part7at912 j (by omega) b912
+  by_cases b920 : j < 928
+  · exact part7at920 j (by omega) b920
+  by_cases b928 : j < 936
+  · exact part7at928 j (by omega) b928
+  by_cases b936 : j < 944
+  · exact part7at936 j (by omega) b936
+  by_cases b944 : j < 952
+  · exact part7at944 j (by omega) b944
+  exact part7at952 j (by omega) hr
+
+end Binary73.Delta112.L32R3
